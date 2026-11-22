@@ -1,0 +1,6 @@
+{
+  "result": "PASS",
+  "samples": 20010,
+  "reset_edges": 5,
+  "physical_validation": "NOT_PERFORMED"
+}

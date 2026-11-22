@@ -55,7 +55,7 @@ def audit(text):
             'mnemonics': sorted({x[2] for x in rows})}
 
 
-def build(out):
+def build(out, board_demo=False):
     out.mkdir(parents=True, exist_ok=True)
     if (ROOT / 'firmware/openrf.h').read_text() != header():
         raise RuntimeError('Firmware header differs from frozen ABI specification')
@@ -69,10 +69,13 @@ def build(out):
     hashes = []
     for n in (0, 1):
         elf = out / f'firmware-{n}.elf'
+        sources = ['firmware/start.S']
+        if not board_demo:
+            sources.append('firmware/selftest.S')
+        sources.append('firmware/board_demo.c' if board_demo else 'firmware/control.c')
         cmd = [t['clang'], *flags, '--ld-path=' + t['lld'],
                '-Wl,--build-id=none', '-Wl,--no-relax', '-Wl,-T,firmware/link.ld',
-               '-Ifirmware', 'firmware/start.S', 'firmware/selftest.S',
-               'firmware/control.c', '-o', str(elf)]
+               '-Ifirmware', *sources, '-o', str(elf)]
         (out / f'command-{n}.json').write_text(json.dumps(cmd, indent=2))
         subprocess.run(cmd, cwd=ROOT, check=True, capture_output=True)
         hashes.append(hashlib.sha256(elf.read_bytes()).hexdigest())
@@ -92,6 +95,9 @@ def build(out):
     result.update(versions=versions, flags=flags, elf_sha256=hashes[0],
                   rom_sha256=hashlib.sha256(image).hexdigest(),
                   binary_sha256=hashlib.sha256(raw).hexdigest(),
+                  firmware_profile='board-demo' if board_demo else 'verification-selftest',
+                  sources=(['firmware/start.S', 'firmware/board_demo.c'] if board_demo else
+                           ['firmware/start.S', 'firmware/selftest.S', 'firmware/control.c']),
                   image_bytes=4096, payload_bytes=len(raw), ram_bytes=1024,
                   entry='0x80000000', reproducible=True)
     (out / 'manifest.json').write_text(json.dumps(result, indent=2)+'\n')
@@ -103,6 +109,8 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--output', type=Path, default=ROOT/'build/vexriscv/firmware')
     p.add_argument('--generate-header', action='store_true')
+    p.add_argument('--board-demo', action='store_true',
+                   help='build the autonomous compact LIFCL board-demo firmware')
     a = p.parse_args()
     if a.generate_header: (ROOT/'firmware/openrf.h').write_text(header())
-    else: build(a.output.resolve())
+    else: build(a.output.resolve(), board_demo=a.board_demo)

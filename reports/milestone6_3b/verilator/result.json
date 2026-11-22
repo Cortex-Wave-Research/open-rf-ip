@@ -1,0 +1,278 @@
+{
+  "result": "PASS",
+  "physical_validation": "NOT_PERFORMED",
+  "partial_reset": {
+    "events": {
+      "start_accept": 3040,
+      "first_sample": 3041,
+      "firmware_ready": 3071
+    },
+    "csr_transcript": [
+      [
+        2916,
+        0,
+        false,
+        null,
+        15
+      ],
+      [
+        2931,
+        4,
+        false,
+        null,
+        15
+      ],
+      [
+        2941,
+        8,
+        false,
+        null,
+        15
+      ],
+      [
+        2956,
+        32,
+        true,
+        1,
+        15
+      ],
+      [
+        2962,
+        48,
+        true,
+        178956971,
+        15
+      ],
+      [
+        2969,
+        52,
+        true,
+        0,
+        15
+      ],
+      [
+        2974,
+        56,
+        true,
+        53687,
+        15
+      ],
+      [
+        2981,
+        60,
+        true,
+        0,
+        15
+      ],
+      [
+        2986,
+        64,
+        true,
+        10000,
+        15
+      ],
+      [
+        2991,
+        68,
+        true,
+        1,
+        15
+      ],
+      [
+        2996,
+        16,
+        true,
+        1,
+        15
+      ],
+      [
+        3001,
+        28,
+        false,
+        null,
+        15
+      ],
+      [
+        3010,
+        20,
+        false,
+        null,
+        15
+      ],
+      [
+        3033,
+        36,
+        true,
+        1,
+        15
+      ],
+      [
+        3039,
+        16,
+        true,
+        2,
+        15
+      ],
+      [
+        3044,
+        20,
+        false,
+        null,
+        15
+      ]
+    ],
+    "checked_samples": 137,
+    "mismatch_counts": {
+      "I": 0,
+      "Q": 0,
+      "valid": 0,
+      "chirp_start": 0,
+      "chirp_end": 0
+    }
+  },
+  "full": {
+    "events": {
+      "start_accept": 3040,
+      "first_sample": 3041,
+      "firmware_ready": 3071,
+      "capture_done": 4065
+    },
+    "csr_transcript": [
+      [
+        2916,
+        0,
+        false,
+        null,
+        15
+      ],
+      [
+        2931,
+        4,
+        false,
+        null,
+        15
+      ],
+      [
+        2941,
+        8,
+        false,
+        null,
+        15
+      ],
+      [
+        2956,
+        32,
+        true,
+        1,
+        15
+      ],
+      [
+        2962,
+        48,
+        true,
+        178956971,
+        15
+      ],
+      [
+        2969,
+        52,
+        true,
+        0,
+        15
+      ],
+      [
+        2974,
+        56,
+        true,
+        53687,
+        15
+      ],
+      [
+        2981,
+        60,
+        true,
+        0,
+        15
+      ],
+      [
+        2986,
+        64,
+        true,
+        10000,
+        15
+      ],
+      [
+        2991,
+        68,
+        true,
+        1,
+        15
+      ],
+      [
+        2996,
+        16,
+        true,
+        1,
+        15
+      ],
+      [
+        3001,
+        28,
+        false,
+        null,
+        15
+      ],
+      [
+        3010,
+        20,
+        false,
+        null,
+        15
+      ],
+      [
+        3033,
+        36,
+        true,
+        1,
+        15
+      ],
+      [
+        3039,
+        16,
+        true,
+        2,
+        15
+      ],
+      [
+        3044,
+        20,
+        false,
+        null,
+        15
+      ]
+    ],
+    "checked_samples": 20010,
+    "mismatch_counts": {
+      "I": 0,
+      "Q": 0,
+      "valid": 0,
+      "chirp_start": 0,
+      "chirp_end": 0
+    }
+  },
+  "payload_bytes": 4112,
+  "double_read": true,
+  "status_hex": "4350363301210e000d600d6000000000",
+  "raw_sha256": "bc8d8cd001d69d7036428936994def0962585547283667eed778e9a4a1fbbd9d",
+  "comparison": {
+    "sample_count": 1024,
+    "mismatch_counts": {
+      "I": 0,
+      "Q": 0,
+      "valid": 0,
+      "chirp_start": 0,
+      "chirp_end": 0
+    },
+    "alignment_offset": 0
+  }
+}

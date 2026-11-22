@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "compared": [
+    "verilator seed6302",
+    "icarus seed6302",
+    "verilator seed6303"
+  ],
+  "complete_result_json_equal": true,
+  "csv_bin_status_bytes_equal": true,
+  "existing_v2_decoder_equal": true,
+  "offline_cpu_reader_equal": true,
+  "raw_sha256": "bc8d8cd001d69d7036428936994def0962585547283667eed778e9a4a1fbbd9d",
+  "physical_validation": "NOT_PERFORMED"
+}

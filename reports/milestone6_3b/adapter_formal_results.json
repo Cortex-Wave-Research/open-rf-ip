@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "tool": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "proof": "SAT temporal induction PASS",
+  "induction_k": 5,
+  "assertions": 8,
+  "cover_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

@@ -1,0 +1,1566 @@
+{
+  "result": "PASS",
+  "scope": "all",
+  "stages": {
+    "tools": {
+      "verilator": {
+        "path": "/usr/bin/verilator",
+        "version": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1)"
+      },
+      "iverilog": {
+        "path": "/usr/bin/iverilog",
+        "version": "Icarus Verilog version 12.0 (stable) ()\n\nCopyright (c) 2000-2021 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n\nIcarus Verilog Preprocessor version 12.0 (stable) ()\n\nCopyright (c) 1999-2021 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n\nIcarus Verilog Parser/Elaborator version 12.0 (stable) ()\n\nCopyright (c) 1998-2021 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n\n FLAGS DLL vvp.tgt\nvvp.tgt: Icarus Verilog VVP Code Generator 12.0 (stable) ()\n\nCopyright (c) 2001-2021 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA."
+      },
+      "vvp": {
+        "path": "/usr/bin/vvp",
+        "version": "Icarus Verilog runtime version 12.0 (stable) ()\n\nCopyright (c) 2001-2021 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA."
+      },
+      "yosys": {
+        "path": "/usr/bin/yosys",
+        "version": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)"
+      },
+      "yosys-smtbmc": {
+        "path": "/usr/bin/yosys-smtbmc"
+      },
+      "sby": {
+        "path": null
+      },
+      "z3": {
+        "path": null
+      },
+      "boolector": {
+        "path": null
+      },
+      "yices": {
+        "path": null
+      },
+      "yices-smt2": {
+        "path": null
+      },
+      "bitwuzla": {
+        "path": null
+      },
+      "ccache": {
+        "path": "/usr/bin/ccache",
+        "version": "ccache version 4.12.3\nFeatures: avx2 file-storage http-storage redis+unix-storage redis-storage\n\nCopyright (C) 2002-2007 Andrew Tridgell\nCopyright (C) 2009-2026 Joel Rosdahl and other contributors\n\nSee <https://ccache.dev/credits.html> for a complete list of contributors.\n\nThis program is free software; you can redistribute it and/or modify it under\nthe terms of the GNU General Public License as published by the Free Software\nFoundation; either version 3 of the License, or (at your option) any later\nversion."
+      },
+      "vcs": {
+        "path": null
+      },
+      "xrun": {
+        "path": null
+      },
+      "vsim": {
+        "path": null
+      },
+      "cvc": {
+        "path": null
+      },
+      "nvc": {
+        "path": null
+      },
+      "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+      "pytest": "9.1.1",
+      "cocotb": "2.1.0",
+      "os": "PRETTY_NAME=\"Ubuntu 26.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"26.04\"\nVERSION=\"26.04.1 LTS (Resolute Raccoon)\"\nVERSION_CODENAME=resolute\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=resolute\nLOGO=ubuntu-logo\n",
+      "policy_audit": "PASS: no repository blackboxing, warning suppression, or explicit fast-X option",
+      "additional_installed_locations": [],
+      "result": "PASS"
+    },
+    "hashes": {
+      "result": "PASS",
+      "head": "3435cc74d802bbade1012ead802762a77a8a5f5c",
+      "tracked_files_unchanged": 151,
+      "production_files": 14,
+      "physical_evidence": {
+        "examples/physical_capture/README.md": "7c9295e45e8edc2ff251c5f1be46c5e3b240cb6f472e5d71d7e7c3fd0d560d70",
+        "examples/physical_capture/capture_1024.bin": "01588b97134f0fd15e7bb73dc4164e59adc20ae0d983de08ec3899d860910d8c",
+        "examples/physical_capture/capture_1024.csv": "838cea308f4670e01a06aa13fcae285304edb8e953b948e3c67764cd3843ff76",
+        "reports/hardware_capture/high_purity_1024.bin": "a330767ded866da6afb130b27300448921d562ead2fba65afed027f73783b964",
+        "reports/hardware_capture/high_purity_1024.csv": "d90676b2796dce1993dc3756796df85f03ddd10a45332cc22f80b871d2d3b52d",
+        "reports/high_purity_physical_verification/comparison_results.json": "5c2d5caea4edcd95fc4626a7d769381b4aad678a2f19e3bd2f6708ae5b24a6da",
+        "reports/high_purity_physical_verification/evidence_manifest.json": "9e67f2bdad952b55bb021b5a72c979b9ab6ce54e216be1cfc056e09288cbbe2e"
+      }
+    },
+    "baseline": {
+      "result": "PASS",
+      "tests": 247,
+      "new_pytest_cases": 0,
+      "exact_waveforms": [
+        {
+          "profile": 0,
+          "engine_kind": 0,
+          "cycles": 10244,
+          "main_samples": 10000,
+          "I_mismatches": 0,
+          "Q_mismatches": 0,
+          "valid_mismatches": 0,
+          "chirp_start_mismatches": 0,
+          "chirp_end_mismatches": 0,
+          "alignment_search": false,
+          "pause_phase_continuity": true,
+          "configuration_via_csr_only": true
+        },
+        {
+          "profile": 0,
+          "engine_kind": 1,
+          "cycles": 10510,
+          "main_samples": 10000,
+          "I_mismatches": 0,
+          "Q_mismatches": 0,
+          "valid_mismatches": 0,
+          "chirp_start_mismatches": 0,
+          "chirp_end_mismatches": 0,
+          "alignment_search": false,
+          "pause_phase_continuity": true,
+          "configuration_via_csr_only": true
+        },
+        {
+          "profile": 1,
+          "engine_kind": 0,
+          "cycles": 10245,
+          "main_samples": 10000,
+          "I_mismatches": 0,
+          "Q_mismatches": 0,
+          "valid_mismatches": 0,
+          "chirp_start_mismatches": 0,
+          "chirp_end_mismatches": 0,
+          "alignment_search": false,
+          "pause_phase_continuity": true,
+          "configuration_via_csr_only": true
+        },
+        {
+          "profile": 1,
+          "engine_kind": 1,
+          "cycles": 10531,
+          "main_samples": 10000,
+          "I_mismatches": 0,
+          "Q_mismatches": 0,
+          "valid_mismatches": 0,
+          "chirp_start_mismatches": 0,
+          "chirp_end_mismatches": 0,
+          "alignment_search": false,
+          "pause_phase_continuity": true,
+          "configuration_via_csr_only": true
+        }
+      ]
+    },
+    "lint": {
+      "result": "PASS",
+      "configurations": [
+        [
+          "openrf_control",
+          0
+        ],
+        [
+          "openrf_controlled_nco",
+          0
+        ],
+        [
+          "openrf_controlled_chirp",
+          0
+        ],
+        [
+          "openrf_control",
+          1
+        ],
+        [
+          "openrf_controlled_nco",
+          1
+        ],
+        [
+          "openrf_controlled_chirp",
+          1
+        ]
+      ],
+      "flags": [
+        "--Wall"
+      ],
+      "suppressions": []
+    },
+    "randomized": {
+      "result": "PASS",
+      "flags": [
+        "--x-initial unique",
+        "--x-assign unique"
+      ],
+      "runtime": [
+        "+verilator+rand+reset+2",
+        "+verilator+seed+N"
+      ],
+      "runs": [
+        {
+          "label": "random-csr-0-0-61101",
+          "seed": 61101,
+          "pre_reset_probe": 7177299548790719783,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61102",
+          "seed": 61102,
+          "pre_reset_probe": 6621775877081388418,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61103",
+          "seed": 61103,
+          "pre_reset_probe": 4093253859213605825,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61104",
+          "seed": 61104,
+          "pre_reset_probe": 17638141010465684682,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61105",
+          "seed": 61105,
+          "pre_reset_probe": 4988815493572366906,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61106",
+          "seed": 61106,
+          "pre_reset_probe": 9044326011488537801,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61107",
+          "seed": 61107,
+          "pre_reset_probe": 6302656226254390396,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61108",
+          "seed": 61108,
+          "pre_reset_probe": 1158091166355513966,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61109",
+          "seed": 61109,
+          "pre_reset_probe": 14484210823672548069,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-0-61110",
+          "seed": 61110,
+          "pre_reset_probe": 9314045396346149956,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61101",
+          "seed": 61101,
+          "pre_reset_probe": 7177299548790719783,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61102",
+          "seed": 61102,
+          "pre_reset_probe": 6621775877081388418,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61103",
+          "seed": 61103,
+          "pre_reset_probe": 4093253859213605825,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61104",
+          "seed": 61104,
+          "pre_reset_probe": 17638141010465684682,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61105",
+          "seed": 61105,
+          "pre_reset_probe": 4988815493572366906,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61106",
+          "seed": 61106,
+          "pre_reset_probe": 9044326011488537801,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61107",
+          "seed": 61107,
+          "pre_reset_probe": 6302656226254390396,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61108",
+          "seed": 61108,
+          "pre_reset_probe": 1158091166355513966,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61109",
+          "seed": 61109,
+          "pre_reset_probe": 14484210823672548069,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-0-1-61110",
+          "seed": 61110,
+          "pre_reset_probe": 9314045396346149956,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-chirp-0-61101",
+          "seed": 61101,
+          "pre_reset_probe": 2571,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 990,
+          "result": "PASS",
+          "waveform": {
+            "profile": 0,
+            "engine_kind": 1,
+            "cycles": 10510,
+            "main_samples": 10000,
+            "I_mismatches": 0,
+            "Q_mismatches": 0,
+            "valid_mismatches": 0,
+            "chirp_start_mismatches": 0,
+            "chirp_end_mismatches": 0,
+            "alignment_search": false,
+            "pause_phase_continuity": true,
+            "configuration_via_csr_only": true
+          }
+        },
+        {
+          "label": "random-chirp-0-61102",
+          "seed": 61102,
+          "pre_reset_probe": 7276,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 990,
+          "result": "PASS",
+          "waveform": {
+            "profile": 0,
+            "engine_kind": 1,
+            "cycles": 10510,
+            "main_samples": 10000,
+            "I_mismatches": 0,
+            "Q_mismatches": 0,
+            "valid_mismatches": 0,
+            "chirp_start_mismatches": 0,
+            "chirp_end_mismatches": 0,
+            "alignment_search": false,
+            "pause_phase_continuity": true,
+            "configuration_via_csr_only": true
+          }
+        },
+        {
+          "label": "random-chirp-0-61103",
+          "seed": 61103,
+          "pre_reset_probe": 15088,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 990,
+          "result": "PASS",
+          "waveform": {
+            "profile": 0,
+            "engine_kind": 1,
+            "cycles": 10510,
+            "main_samples": 10000,
+            "I_mismatches": 0,
+            "Q_mismatches": 0,
+            "valid_mismatches": 0,
+            "chirp_start_mismatches": 0,
+            "chirp_end_mismatches": 0,
+            "alignment_search": false,
+            "pause_phase_continuity": true,
+            "configuration_via_csr_only": true
+          }
+        },
+        {
+          "label": "random-csr-1-0-61101",
+          "seed": 61101,
+          "pre_reset_probe": 7177299548790719783,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61102",
+          "seed": 61102,
+          "pre_reset_probe": 6621775877081388418,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61103",
+          "seed": 61103,
+          "pre_reset_probe": 4093253859213605825,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61104",
+          "seed": 61104,
+          "pre_reset_probe": 17638141010465684682,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61105",
+          "seed": 61105,
+          "pre_reset_probe": 4988815493572366906,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61106",
+          "seed": 61106,
+          "pre_reset_probe": 9044326011488537801,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61107",
+          "seed": 61107,
+          "pre_reset_probe": 6302656226254390396,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61108",
+          "seed": 61108,
+          "pre_reset_probe": 1158091166355513966,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61109",
+          "seed": 61109,
+          "pre_reset_probe": 14484210823672548069,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-0-61110",
+          "seed": 61110,
+          "pre_reset_probe": 9314045396346149956,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61101",
+          "seed": 61101,
+          "pre_reset_probe": 7177299548790719783,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61102",
+          "seed": 61102,
+          "pre_reset_probe": 6621775877081388418,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61103",
+          "seed": 61103,
+          "pre_reset_probe": 4093253859213605825,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61104",
+          "seed": 61104,
+          "pre_reset_probe": 17638141010465684682,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61105",
+          "seed": 61105,
+          "pre_reset_probe": 4988815493572366906,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61106",
+          "seed": 61106,
+          "pre_reset_probe": 9044326011488537801,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61107",
+          "seed": 61107,
+          "pre_reset_probe": 6302656226254390396,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61108",
+          "seed": 61108,
+          "pre_reset_probe": 1158091166355513966,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61109",
+          "seed": 61109,
+          "pre_reset_probe": 14484210823672548069,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-csr-1-1-61110",
+          "seed": 61110,
+          "pre_reset_probe": 9314045396346149956,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 929,
+          "result": "PASS"
+        },
+        {
+          "label": "random-chirp-1-61101",
+          "seed": 61101,
+          "pre_reset_probe": 181108,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 990,
+          "result": "PASS",
+          "waveform": {
+            "profile": 1,
+            "engine_kind": 1,
+            "cycles": 10531,
+            "main_samples": 10000,
+            "I_mismatches": 0,
+            "Q_mismatches": 0,
+            "valid_mismatches": 0,
+            "chirp_start_mismatches": 0,
+            "chirp_end_mismatches": 0,
+            "alignment_search": false,
+            "pause_phase_continuity": true,
+            "configuration_via_csr_only": true
+          }
+        },
+        {
+          "label": "random-chirp-1-61102",
+          "seed": 61102,
+          "pre_reset_probe": 108085,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 990,
+          "result": "PASS",
+          "waveform": {
+            "profile": 1,
+            "engine_kind": 1,
+            "cycles": 10531,
+            "main_samples": 10000,
+            "I_mismatches": 0,
+            "Q_mismatches": 0,
+            "valid_mismatches": 0,
+            "chirp_start_mismatches": 0,
+            "chirp_end_mismatches": 0,
+            "alignment_search": false,
+            "pause_phase_continuity": true,
+            "configuration_via_csr_only": true
+          }
+        },
+        {
+          "label": "random-chirp-1-61103",
+          "seed": 61103,
+          "pre_reset_probe": 84728,
+          "scenarios": [
+            "idle",
+            "dirty shadow",
+            "immediately after LOW",
+            "immediately after HIGH",
+            "immediately before COMMIT execution",
+            "immediately after COMMIT execution",
+            "busy engine",
+            "paused busy engine",
+            "RUN_ENABLE low with valid config",
+            "sticky error/completion",
+            "repeated reset 0",
+            "repeated reset 1",
+            "repeated reset 2",
+            "repeated reset 3"
+          ],
+          "cycles": 990,
+          "result": "PASS",
+          "waveform": {
+            "profile": 1,
+            "engine_kind": 1,
+            "cycles": 10531,
+            "main_samples": 10000,
+            "I_mismatches": 0,
+            "Q_mismatches": 0,
+            "valid_mismatches": 0,
+            "chirp_start_mismatches": 0,
+            "chirp_end_mismatches": 0,
+            "alignment_search": false,
+            "pause_phase_continuity": true,
+            "configuration_via_csr_only": true
+          }
+        }
+      ]
+    },
+    "cross": {
+      "result": "PASS",
+      "runs": [
+        {
+          "profile": 0,
+          "seed": null,
+          "transactions": 94,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 0,
+          "seed": 61201,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 0,
+          "seed": 61202,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 0,
+          "seed": 61203,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 0,
+          "seed": 61204,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 0,
+          "seed": 61205,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 1,
+          "seed": null,
+          "transactions": 94,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 1,
+          "seed": 61201,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 1,
+          "seed": 61202,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 1,
+          "seed": 61203,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 1,
+          "seed": 61204,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        },
+        {
+          "profile": 1,
+          "seed": 61205,
+          "transactions": 594,
+          "verilator_python": "PASS",
+          "cross_simulator": "PASS"
+        }
+      ],
+      "reason": null
+    },
+    "formal": {
+      "result": "PASS",
+      "engine": "Yosys SAT temporal induction",
+      "solver": "built-in ezSAT / MiniSAT",
+      "runs": [
+        {
+          "boundary": "wb",
+          "profile": 0,
+          "kind": 1,
+          "assertions": 9,
+          "bounded_depth": 24,
+          "induction": "PASS",
+          "induction_k": 3,
+          "induction_seq": 4,
+          "cover_bits": [
+            0,
+            1,
+            2
+          ],
+          "cover_depth": 24,
+          "result": "PASS"
+        },
+        {
+          "boundary": "csr",
+          "profile": 0,
+          "kind": 0,
+          "assertions": 31,
+          "bounded_depth": null,
+          "induction": "PASS",
+          "induction_k": 2,
+          "induction_seq": 4,
+          "cover_bits": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "cover_depth": 24,
+          "result": "PASS"
+        },
+        {
+          "boundary": "csr",
+          "profile": 0,
+          "kind": 1,
+          "assertions": 31,
+          "bounded_depth": null,
+          "induction": "PASS",
+          "induction_k": 2,
+          "induction_seq": 4,
+          "cover_bits": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            2
+          ],
+          "cover_depth": 24,
+          "result": "PASS"
+        },
+        {
+          "boundary": "csr",
+          "profile": 1,
+          "kind": 0,
+          "assertions": 31,
+          "bounded_depth": null,
+          "induction": "PASS",
+          "induction_k": 2,
+          "induction_seq": 4,
+          "cover_bits": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "cover_depth": 24,
+          "result": "PASS"
+        },
+        {
+          "boundary": "csr",
+          "profile": 1,
+          "kind": 1,
+          "assertions": 31,
+          "bounded_depth": null,
+          "induction": "PASS",
+          "induction_k": 2,
+          "induction_seq": 4,
+          "cover_bits": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            2
+          ],
+          "cover_depth": 24,
+          "result": "PASS"
+        }
+      ],
+      "assertion_instances": 133,
+      "covers_reached": 49
+    }
+  },
+  "verification_source_sha256": {
+    "scripts/run_verification_signoff.py": "51102f719af7a24e68867bd3f94b2b3e6efaa602a2a73ca0c85d197be0cb0baa",
+    "docs/verification_policy.md": "14cb6e508553bc7e2501ec0e1036a782f47d6afd65d4a525ab4873b4753a0ef5",
+    "verification/signoff/formal.py": "f0e7d26237252543d6d6c741e4a76ae88cb0aba2008ea507bb360c6ea84037a0",
+    "verification/signoff/transactions.py": "dcd8a4cd58888239317fa90c9eb63cc5152f562f7023a7aec88cf398e5c86a97",
+    "verification/signoff/cross_sim.py": "dbc7a1ab982ef31986220db706b144e684aded48c4ccea8e934955c9861ca9d2",
+    "verification/signoff/reset_stress.py": "2d3cef57914aaf0b6c3265704a7cf6a8bf64885920b25977f2b259680a234548",
+    "verification/formal/openrf_wb_formal.sv": "dda56ca2ba5929bea4d04ea6bf6b0831213aa1630b52d4eb80c0862944a63577",
+    "verification/formal/openrf_csr_formal.sv": "0a7cb65e553e791a99ca026005ca62a3a685c4d72e560182a03a9c9b71d1db2b",
+    "verification/formal/openrf_dbus_wishbone_formal.sv": "727315e58fc65ad776064dcbf7e601091d89cf2230c58fe1c59a75d1bcfcc333"
+  }
+}

@@ -1,0 +1,10 @@
+# Preserve new milestone evidence exactly, including CSV CRLF bytes.
+hardware_capture/cpu_6_3b_run01.csv -text whitespace=cr-at-eol
+hardware_capture/cpu_6_3b_run01.bin -text
+hardware_capture/cpu_6_3b_run01.status.bin -text
+hardware_capture/cpu_6_3b_run01.acquisition.json -text
+cpu_6_3b_run01_comparison/comparison.csv -text whitespace=cr-at-eol
+cpu_6_3b_run01_comparison/comparison.json -text
+milestone6_3b/visualizations/*.png -text
+milestone6_3b/*.json -text
+milestone6_3b/*/*.json -text

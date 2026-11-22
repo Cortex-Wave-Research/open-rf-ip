@@ -1,0 +1,6 @@
+{
+  "simulator": "verilator",
+  "seed": 6303,
+  "tests": 2,
+  "result": "PASS"
+}
