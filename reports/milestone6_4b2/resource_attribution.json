@@ -1,0 +1,110 @@
+{
+  "caveat": "Attribution by retained synthesis cell names. Optimization can move or merge logic; these are not isolated marginal costs.",
+  "total": {
+    "$scopeinfo": 20,
+    "FD1P3IX": 6610,
+    "LUT4": 9344,
+    "WIDEFN9": 1355,
+    "IB": 2,
+    "CCU2": 333,
+    "PDPSC16K": 3,
+    "FD1P3JX": 17,
+    "INV": 14,
+    "DP16K": 1,
+    "VLO": 1,
+    "FD1P3DX": 45,
+    "FD1P3BX": 2,
+    "DPR16X4": 160,
+    "VHI": 1,
+    "OB": 2,
+    "BB": 1
+  },
+  "groups": {
+    "other": {
+      "$scopeinfo": 9,
+      "FD1P3IX": 38,
+      "LUT4": 1598,
+      "WIDEFN9": 102,
+      "CCU2": 4,
+      "OB": 2,
+      "INV": 4,
+      "BB": 1,
+      "FD1P3JX": 1
+    },
+    "capture_control": {
+      "FD1P3IX": 343,
+      "LUT4": 401,
+      "WIDEFN9": 89,
+      "IB": 1,
+      "CCU2": 66,
+      "$scopeinfo": 1
+    },
+    "capture_metadata": {
+      "PDPSC16K": 1,
+      "FD1P3IX": 1,
+      "LUT4": 27,
+      "WIDEFN9": 3,
+      "CCU2": 16
+    },
+    "capture_samples": {
+      "FD1P3IX": 13,
+      "LUT4": 13,
+      "PDPSC16K": 2,
+      "CCU2": 11
+    },
+    "command_i2c": {
+      "FD1P3IX": 2111,
+      "FD1P3JX": 5,
+      "LUT4": 1883,
+      "WIDEFN9": 161,
+      "CCU2": 24,
+      "IB": 1
+    },
+    "capture_i2c": {
+      "FD1P3IX": 32,
+      "LUT4": 156,
+      "WIDEFN9": 29,
+      "CCU2": 18,
+      "INV": 1,
+      "FD1P3JX": 4
+    },
+    "mailbox": {
+      "FD1P3IX": 2630,
+      "WIDEFN9": 33,
+      "LUT4": 28,
+      "CCU2": 17
+    },
+    "waveform_control": {
+      "$scopeinfo": 7,
+      "FD1P3IX": 749,
+      "INV": 5,
+      "LUT4": 773,
+      "WIDEFN9": 95,
+      "CCU2": 85,
+      "FD1P3JX": 1,
+      "DP16K": 1
+    },
+    "cpu": {
+      "VLO": 1,
+      "FD1P3IX": 511,
+      "FD1P3DX": 45,
+      "LUT4": 558,
+      "WIDEFN9": 145,
+      "CCU2": 54,
+      "FD1P3BX": 2,
+      "$scopeinfo": 2,
+      "DPR16X4": 32,
+      "VHI": 1
+    },
+    "cpu_memory": {
+      "$scopeinfo": 1,
+      "FD1P3IX": 182,
+      "LUT4": 3907,
+      "WIDEFN9": 698,
+      "INV": 4,
+      "FD1P3JX": 6,
+      "CCU2": 38,
+      "DPR16X4": 128
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "simulators": [
+    "verilator",
+    "icarus"
+  ],
+  "samples_per_simulator": 2048,
+  "total_samples": 4096,
+  "observation": "direct simulated capture RAM; not serial download"
+}

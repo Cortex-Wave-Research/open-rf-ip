@@ -1,0 +1,2090 @@
+{
+  "kind": "DERIVED_PUBLIC_SUMMARY",
+  "qualification": "Original XML retained locally unchanged; hostname and suite timestamps omitted. Recorded tests, not new executions.",
+  "results": {
+    "baseline.xml": {
+      "source_sha256": "af82657988a4b0bae0e4b175b72ed929b34a3b48329e1e10c1d63a89dd6d32c7",
+      "tests": 247,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.pytest.test_control_register_map",
+          "name": "test_generated_map_current",
+          "seconds": "0.079"
+        },
+        {
+          "classname": "verification.pytest.test_control_register_map",
+          "name": "test_generator_detects_stale",
+          "seconds": "0.082"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_state_contract[0-False]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_state_contract[0-True]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_state_contract[1-False]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_state_contract[1-True]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_signed_compact_validation[2147483647-0-True]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_signed_compact_validation[2147483648-4294967295-True]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_signed_compact_validation[2147483648-0-False]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_signed_compact_validation[1-4294967295-False]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[32]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[40]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[44]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[48]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[52]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[56]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[60]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[64]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_zero_select_marks_dirty_without_changing_bits[68]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_model",
+          "name": "test_completion_wins_clear_and_sequence_wrap",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_csr_bus[0-0]",
+          "seconds": "0.769"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_csr_bus[0-1]",
+          "seconds": "0.774"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_csr_bus[1-0]",
+          "seconds": "0.764"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_csr_bus[1-1]",
+          "seconds": "0.757"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_controlled_waveform[0-0]",
+          "seconds": "1.487"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_controlled_waveform[0-1]",
+          "seconds": "1.469"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_controlled_waveform[1-0]",
+          "seconds": "1.684"
+        },
+        {
+          "classname": "verification.pytest.test_control_plane_rtl",
+          "name": "test_controlled_waveform[1-1]",
+          "seconds": "1.658"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_conversion[0-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_conversion[25-1073741824]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_conversion[-25-3221225472]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_conversion[50-2147483648]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_conversion[-50-2147483648]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_conversion[10-429496730]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_half_lsb_rounding[-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_half_lsb_rounding[1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_frequency[1-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_frequency[1--1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_frequency[51-100]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_frequency[-51-100]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_frequency_error_bound",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_phase_wrapping",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_fixed_frequency_evolution[0]",
+          "seconds": "0.004"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_fixed_frequency_evolution[1]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_fixed_frequency_evolution[1073741824]",
+          "seconds": "0.004"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_fixed_frequency_evolution[2147483648]",
+          "seconds": "0.005"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_fixed_frequency_evolution[429496730]",
+          "seconds": "0.004"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_fixed_frequency_evolution[4294967295]",
+          "seconds": "0.004"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_continuity_and_reset",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_iq_cardinal_phases[2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_iq_cardinal_phases[8]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_iq_cardinal_phases[14]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_iq_cardinal_phases[16]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_iq_cardinal_phases[32]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_iq_diagonal",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_rounding[0-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_rounding[0.5-4]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_rounding[-0.5--4]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_rounding[1-7]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_signed_rounding[-1--7]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_quantization_error_and_range",
+          "seconds": "0.011"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_amplitude[nan]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_amplitude[inf]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_amplitude[-1.01]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_amplitude[1.01]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_width[1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_width[33]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_width[14.5]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_width[True]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_phase_words[-1-ValueError]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_phase_words[4294967296-ValueError]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_phase_words[1.5-TypeError]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco",
+          "name": "test_invalid_phase_words[True-TypeError]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_committed_lut_is_reproducible",
+          "seconds": "0.243"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[3]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[4]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[5]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[6]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[7]",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[8]",
+          "seconds": "0.004"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[9]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[10]",
+          "seconds": "0.013"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[11]",
+          "seconds": "0.025"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_numerical_contract[12]",
+          "seconds": "0.050"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_clock_model_reset_hold_and_continuity",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_lut_width[1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_lut_width[13]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_lut_width[10.5]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_lut_width[True]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[2]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[3]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[4]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[5]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[6]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[7]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[8]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[9]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[10]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[11]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[12]",
+          "seconds": "0.022"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[13]",
+          "seconds": "0.022"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[14]",
+          "seconds": "0.006"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[15]",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_output_width_and_signed_encoding[16]",
+          "seconds": "0.022"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_lut_phase_matches_original_32bit_source_of_truth",
+          "seconds": "0.031"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_parameterized_phase_wrap[2-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_parameterized_phase_wrap[12-12]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_parameterized_phase_wrap[16-8]",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_parameterized_phase_wrap[64-12]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_parameter_widths[9-14]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_parameter_widths[65-14]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_parameter_widths[32-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_nco_lut",
+          "name": "test_reject_invalid_parameter_widths[32-17]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[100-7-10]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[100--7-10]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[123-0-20]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[9-3-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[9--3-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[4294967294-7-20]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[3--8-20]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[1879048192--2147483648-20]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[0-2147483647-20]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_closed_form_phase[85899346-77317-10000]",
+          "seconds": "0.068"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_repeat_continuity[1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_repeat_continuity[2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_repeat_continuity[17]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_controls_and_latching",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_demo_quantization",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_rounding[value0-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_rounding[value1--1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_rounding[value2-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_rounding[value3--2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_config[args0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_config[args1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_config[args2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_config[args3]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_config[args4]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_config[args5]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_frequency_config[args0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_frequency_config[args1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_frequency_config[args2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_invalid_frequency_config[args3]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_chirp",
+          "name": "test_downward_and_single_frequency_config",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_rf_nco",
+          "name": "test_rf_nco[32-14-2]",
+          "seconds": "4.208"
+        },
+        {
+          "classname": "verification.pytest.test_rf_nco",
+          "name": "test_rf_nco[32-14-10]",
+          "seconds": "4.263"
+        },
+        {
+          "classname": "verification.pytest.test_rf_nco",
+          "name": "test_rf_nco[32-14-12]",
+          "seconds": "4.551"
+        },
+        {
+          "classname": "verification.pytest.test_rf_nco",
+          "name": "test_rf_nco[16-8-8]",
+          "seconds": "3.963"
+        },
+        {
+          "classname": "verification.pytest.test_rf_nco",
+          "name": "test_rf_nco[64-16-8]",
+          "seconds": "4.391"
+        },
+        {
+          "classname": "verification.pytest.test_rf_nco",
+          "name": "test_rf_nco[12-2-12]",
+          "seconds": "4.290"
+        },
+        {
+          "classname": "verification.pytest.test_rf_chirp_nco",
+          "name": "test_chirp_rtl[chirp_controller-False]",
+          "seconds": "5.667"
+        },
+        {
+          "classname": "verification.pytest.test_rf_chirp_nco",
+          "name": "test_chirp_rtl[rf_chirp_nco-False]",
+          "seconds": "7.424"
+        },
+        {
+          "classname": "verification.pytest.test_rf_chirp_nco",
+          "name": "test_chirp_rtl[rf_chirp_nco-True]",
+          "seconds": "0.644"
+        },
+        {
+          "classname": "verification.pytest.test_nco_waveform",
+          "name": "test_inspection_waveform",
+          "seconds": "0.636"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_entire_grid_against_direct_trig",
+          "seconds": "0.133"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_rom_reproducible",
+          "seconds": "1.159"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_endpoint_accuracy",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[0-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[0-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[0-10000]",
+          "seconds": "0.040"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[1-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[1-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[1-10000]",
+          "seconds": "0.038"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[-1-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[-1-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[-1-10000]",
+          "seconds": "0.040"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[-9223372036854775808-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[-9223372036854775808-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[-9223372036854775808-10000]",
+          "seconds": "0.046"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[9223372036854775807-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[9223372036854775807-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_chirp_closed_form_and_drain[9223372036854775807-10000]",
+          "seconds": "0.044"
+        },
+        {
+          "classname": "verification.pytest.test_high_purity_model",
+          "name": "test_nco_flush_pause_reset",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.pytest.test_production_modes",
+          "name": "test_modes[rf_nco_mode-0]",
+          "seconds": "8.645"
+        },
+        {
+          "classname": "verification.pytest.test_production_modes",
+          "name": "test_modes[rf_nco_mode-1]",
+          "seconds": "13.967"
+        },
+        {
+          "classname": "verification.pytest.test_production_modes",
+          "name": "test_modes[rf_chirp_nco_mode-0]",
+          "seconds": "13.663"
+        },
+        {
+          "classname": "verification.pytest.test_production_modes",
+          "name": "test_modes[rf_chirp_nco_mode-1]",
+          "seconds": "14.111"
+        },
+        {
+          "classname": "fpga.lifcl40.test_nco_top",
+          "name": "test_nco_top",
+          "seconds": "1.230"
+        },
+        {
+          "classname": "fpga.lifcl40.test_chirp_top",
+          "name": "test_chirp_top",
+          "seconds": "2.135"
+        },
+        {
+          "classname": "fpga.lifcl40.test_physical_top",
+          "name": "test_physical_top[6000000-300]",
+          "seconds": "4.347"
+        },
+        {
+          "classname": "fpga.lifcl40.test_physical_top",
+          "name": "test_physical_top[11-2]",
+          "seconds": "4.131"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_capture",
+          "name": "test_capture",
+          "seconds": "44.430"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_capture",
+          "name": "test_integrated_capture",
+          "seconds": "0.735"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_format",
+          "name": "test_signs_and_indices",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_format",
+          "name": "test_reject[short]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_format",
+          "name": "test_reject[magic]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_format",
+          "name": "test_reject[error]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_format",
+          "name": "test_reject[reserved]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_format",
+          "name": "test_reject[invalid]",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_format",
+          "name": "test_reject[start]",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_signed18_and_rfc1_evidence",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[short]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[extra]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[magic]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[version]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[error]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[reserved]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[invalid]",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[start]",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[second_start]",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[width]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[count]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_format",
+          "name": "test_reject[header_reserved]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_capture",
+          "name": "test_transport",
+          "seconds": "56.361"
+        },
+        {
+          "classname": "fpga.lifcl40.high_purity_capture.test_high_purity_capture",
+          "name": "test_integration",
+          "seconds": "0.759"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_reference_contract_and_zero_error",
+          "seconds": "0.023"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[columns]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[missing]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[extra]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[duplicate]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[reorder]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[range_I]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[range_Q]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[valid]",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[start]",
+          "seconds": "0.009"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[end]",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[fraction]",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[missing_cell]",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_malformed_input_rejected[extra_cell]",
+          "seconds": "0.009"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_each_mismatch_fails_and_reports_first[I]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_each_mismatch_fails_and_reports_first[Q]",
+          "seconds": "0.016"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_each_mismatch_fails_and_reports_first[valid]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_each_mismatch_fails_and_reports_first[chirp_start]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_each_mismatch_fails_and_reports_first[chirp_end]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_shift_is_not_silently_corrected",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_large_failure_is_bounded",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_manifest_rejects_changed_evidence",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_raw_csv_disagreement_is_detected",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_hardware_verification",
+          "name": "test_public_physical_evidence_exact_match",
+          "seconds": "0.019"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_pinned_physical_evidence_exact",
+          "seconds": "0.028"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[header]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[short]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[duplicate]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[reorder]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[width]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[flag]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[fraction]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_malformed_rejected[extra]",
+          "seconds": "0.003"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_each_field_exact_no_tolerance[I]",
+          "seconds": "0.011"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_each_field_exact_no_tolerance[Q]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_each_field_exact_no_tolerance[valid]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_each_field_exact_no_tolerance[chirp_start]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_each_field_exact_no_tolerance[chirp_end]",
+          "seconds": "0.010"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_no_silent_realignment",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_hash_tampering_rejected",
+          "seconds": "0.002"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_raw_csv_disagreement_and_absence",
+          "seconds": "0.013"
+        },
+        {
+          "classname": "analysis.test_high_purity_hardware",
+          "name": "test_reference_matches_closed_form",
+          "seconds": "0.007"
+        }
+      ]
+    },
+    "host-tests-signoff.xml": {
+      "source_sha256": "d9163dce3b922aa2f75218b1a12727d61258f68d06f0f3511ba8b7ff2eb2043f",
+      "tests": 100,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_extension[8]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_extension[9]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_extension[10]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_extension[11]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_short[0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_short[1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_short[1023]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_short[4294967296]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_sequence[0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_sequence[-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_sequence[4294967296]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[1-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[2-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[3-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[6-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[7-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[8-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[9-1023]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[10-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[11-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[12-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[13-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[16-1023]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[17-2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[18-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[19-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[20-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[21-12]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[22-16]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[23-24000000]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_metadata_rejection[24-1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_crc",
+          "seconds": "0.000"
+        },
+        {
+          "classname": "verification.runtime_capture.test_capture_protocol",
+          "name": "test_legacy_byte_identity",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_exact",
+          "seconds": "0.021"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_numerical_error",
+          "seconds": "0.015"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_stale[generation]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_stale[config_id]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_stale[session]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_truncated",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_hash",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_phase",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_lock_ticket",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_failed_release",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "verification.runtime_capture.test_evidence",
+          "name": "test_no_origin",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_client",
+          "name": "test_acquire",
+          "seconds": "0.020"
+        },
+        {
+          "classname": "verification.runtime_capture.test_client",
+          "name": "test_reject_inconsistent",
+          "seconds": "0.008"
+        },
+        {
+          "classname": "verification.runtime_capture.test_client",
+          "name": "test_timeout_retry",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_client",
+          "name": "test_serialization",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_client",
+          "name": "test_identification",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_client",
+          "name": "test_download_deadline",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime_capture.test_client",
+          "name": "test_retry_waits_for_mailbox",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-2147483648-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-2147483648-178956971]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-2147483648-357913941]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-2147483648-715827883]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-2147483648-4294967295]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-1-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-1-178956971]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-1-357913941]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-1-715827883]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[-1-4294967295]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[0-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[0-178956971]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[0-357913941]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[0-715827883]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[0-4294967295]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[53687-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[53687-178956971]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[53687-357913941]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[53687-715827883]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[53687-4294967295]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[2147483647-0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[2147483647-178956971]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[2147483647-357913941]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[2147483647-715827883]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_integer_roundtrip[2147483647-4294967295]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[4]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[6]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[8]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[16]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[20]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[22]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[24]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[56]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[60]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_corrupt_byte_fails_crc[63]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_bad_length[0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_bad_length[1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_bad_length[63]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_bad_length[65]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_bad_length[128]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_invalid_config[config0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_invalid_config[config1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_invalid_config[config2]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_invalid_config[config3]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_invalid_config[config4]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_invalid_config[config5]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "verification.runtime.test_protocol",
+          "name": "test_crc_and_result",
+          "seconds": "0.001"
+        }
+      ]
+    },
+    "legacy-parser.xml": {
+      "source_sha256": "319c143e5e2110f8f67e2734be15a3b4299812bc04c046ec303d713131a84670",
+      "tests": 40,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_exact_independent_closed_form_and_comparison",
+          "seconds": "0.034"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_single_code_error_fails_exactly[1]",
+          "seconds": "0.020"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_single_code_error_fails_exactly[2]",
+          "seconds": "0.020"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_single_code_error_fails_exactly[5]",
+          "seconds": "0.018"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_invalid_flags_rejected[3]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_invalid_flags_rejected[4]",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_no_phase_alignment_search",
+          "seconds": "0.026"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[4]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[5]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[6]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[7]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[8]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[12]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_corruption_rejected[15]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[0]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[1]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[32]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[35]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[37]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[41]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[49]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[97]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_status_failure_or_reserved_bits_rejected[161]",
+          "seconds": "0.001"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_evidence_tampering_rejected[.csv]",
+          "seconds": "0.009"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_evidence_tampering_rejected[.bin]",
+          "seconds": "0.009"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_evidence_tampering_rejected[.status.bin]",
+          "seconds": "0.009"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_csv_structure_and_raw_consistency[missing]",
+          "seconds": "0.013"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_csv_structure_and_raw_consistency[duplicate]",
+          "seconds": "0.014"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_csv_structure_and_raw_consistency[order]",
+          "seconds": "0.013"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_csv_structure_and_raw_consistency[header]",
+          "seconds": "0.011"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_csv_structure_and_raw_consistency[value]",
+          "seconds": "0.013"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_reader_double_read_and_no_overwrite",
+          "seconds": "0.016"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_reader_rejects_unstable_payload",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_reader_rejects_standalone_capture",
+          "seconds": "0.007"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_old_physical_chirp_cannot_pass_cpu_comparison",
+          "seconds": "0.013"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_cli_failure_exit_and_report[mismatch]",
+          "seconds": "0.124"
+        },
+        {
+          "classname": "analysis.test_cpu_capture",
+          "name": "test_cli_failure_exit_and_report[missing_raw]",
+          "seconds": "0.107"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_capture",
+          "name": "test_capture",
+          "seconds": "46.543"
+        },
+        {
+          "classname": "fpga.lifcl40.capture.test_capture",
+          "name": "test_integrated_capture",
+          "seconds": "0.753"
+        }
+      ]
+    },
+    "legacy-cpu-verilator/results.xml": {
+      "source_sha256": "fc782ec69163659c474731bface59a5370043e107cf7a5d6436de17f131cce29",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.lifcl40.cpu_capture_cocotb",
+          "name": "real_cpu_capture_and_serial_readback",
+          "seconds": "30.365"
+        },
+        {
+          "classname": "verification.lifcl40.cpu_capture_cocotb",
+          "name": "reset_aborts_i2c_and_restarts_cpu",
+          "seconds": "2.192"
+        }
+      ]
+    },
+    "legacy-cpu-icarus/results.xml": {
+      "source_sha256": "4714cd82a4d12d5b0af8292b6581781c28ce2e8bbd702b43ed24299b91fd6b13",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.lifcl40.cpu_capture_cocotb",
+          "name": "real_cpu_capture_and_serial_readback",
+          "seconds": "546.186"
+        },
+        {
+          "classname": "verification.lifcl40.cpu_capture_cocotb",
+          "name": "reset_aborts_i2c_and_restarts_cpu",
+          "seconds": "3.456"
+        }
+      ]
+    },
+    "session-verilator-02/results.xml": {
+      "source_sha256": "33355db2f75dad4aa6807a35ec9f04971261552a103321a8a92c1bcf648dd820",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.runtime_capture.session_cocotb",
+          "name": "ownership",
+          "seconds": "0.210"
+        }
+      ]
+    },
+    "session-icarus-02/results.xml": {
+      "source_sha256": "132576841d5a9d5a577c6b394165816471b7710e87b90349af867476b2c2dd1d",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.runtime_capture.session_cocotb",
+          "name": "ownership",
+          "seconds": "0.351"
+        }
+      ]
+    },
+    "cpu-verilator-02/results.xml": {
+      "source_sha256": "afa8a74789304a7b2d877c6141438dafd3d05bf0e388d840f0280a441a51bc59",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.runtime_capture.runtime_cocotb",
+          "name": "runtime",
+          "seconds": "541.708"
+        }
+      ]
+    },
+    "cpu-icarus-01/results.xml": {
+      "source_sha256": "0d2d99d5dbb22d69655eacf48a527d149a787c0d7861abf543bceaa35f3dc133",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.runtime_capture.runtime_cocotb",
+          "name": "runtime",
+          "seconds": "2498.439"
+        }
+      ]
+    },
+    "recovery-verilator-01/results.xml": {
+      "source_sha256": "5d1d3f2627557770c500e3989cf0a81af13b3a2bc97cd82f38c10c8de3e14727",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.runtime_capture.recovery_cocotb",
+          "name": "abort_duplicate",
+          "seconds": "43.253"
+        }
+      ]
+    },
+    "recovery-icarus-01/results.xml": {
+      "source_sha256": "a683f2c97e8c0c40c86629431e7ad27213748352d86c7ac639f18b2a7e9d7479",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "classname": "verification.runtime_capture.recovery_cocotb",
+          "name": "abort_duplicate",
+          "seconds": "160.507"
+        }
+      ]
+    }
+  }
+}

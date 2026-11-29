@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "origin": "SIMULATED",
+  "simulators": [
+    "verilator",
+    "icarus"
+  ],
+  "captures_per_simulator": 9,
+  "unique_configurations": 6,
+  "samples_per_simulator": 9216,
+  "total_samples": 18432,
+  "alignment_offset": 0,
+  "all_mismatches": 0
+}

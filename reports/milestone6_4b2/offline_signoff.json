@@ -1,0 +1,65 @@
+{
+  "result": "OFFLINE_VERIFIED",
+  "physical_validation": "NOT_PERFORMED",
+  "head": "34fdd8a233282df7633eec7b379020163212693a",
+  "branch": "master",
+  "tests": {
+    "baseline.xml": 247,
+    "host-tests-signoff.xml": 100,
+    "legacy-parser.xml": 40,
+    "legacy-cpu-verilator/results.xml": 2,
+    "legacy-cpu-icarus/results.xml": 2,
+    "session-verilator-02/results.xml": 1,
+    "session-icarus-02/results.xml": 1,
+    "cpu-verilator-02/results.xml": 1,
+    "cpu-icarus-01/results.xml": 1,
+    "recovery-verilator-01/results.xml": 1,
+    "recovery-icarus-01/results.xml": 1
+  },
+  "serial_capture_cross_verification": {
+    "result": "PASS",
+    "origin": "SIMULATED",
+    "simulators": [
+      "verilator",
+      "icarus"
+    ],
+    "captures_per_simulator": 9,
+    "unique_configurations": 6,
+    "samples_per_simulator": 9216,
+    "total_samples": 18432,
+    "alignment_offset": 0,
+    "all_mismatches": 0
+  },
+  "focused_ram_samples_per_simulator": 2048,
+  "total_complex_samples_across_both_simulators": 22528,
+  "distinct_serial_configurations": 6,
+  "additional_direct_ram_configurations": 2,
+  "build": {
+    "device": "LIFCL-40-9BG400C",
+    "target_mhz": 12,
+    "fmax_mhz": 83.72404479980469,
+    "setup_slack_ns": 71.38933322689876,
+    "utilization": {
+      "DCC": 1,
+      "OXIDE_COMB": 13370,
+      "OXIDE_EBR": 4,
+      "OXIDE_FF": 6674,
+      "RAMW": 160,
+      "SEIO33_CORE": 5,
+      "VCC_DRV": 1
+    },
+    "bitstream": "build/lifcl40/runtime_capture/runtime.bit",
+    "bitstream_sha256": "d6f234e7b8f4e276b7acbc8880e95a4d68b8e80d2142cfae823857071af0b9fa"
+  },
+  "preserved_files": 265,
+  "intentionally_updated_preserved_files": [
+    "PROJECT_MEMORY.md"
+  ],
+  "original_bitstreams_preserved": true,
+  "limitations": [
+    "No physical transport adapter or hardware qualification",
+    "Phase-zero prefix captures only",
+    "Single persisted session; global-reset IDs restart",
+    "No full new formal proof or long-duration soak"
+  ]
+}

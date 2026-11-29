@@ -1,0 +1,19 @@
+{
+  "schema": "RCAP-EVIDENCE-1",
+  "origin": "SIMULATED",
+  "session": 7219943320220492850,
+  "generation": 6,
+  "config_id": 16,
+  "sha256": {
+    "request.bin": "183f0cb7501fb026026dd87120d3b27023134c7d1032c47260ee95b8fef079a8",
+    "applied.bin": "ae3535f76cb5b8a414534927b3b1d082b94ce45ba732da9f4b9d30542de000f5",
+    "lock.bin": "b845b115ff0734eaaf5ee3524e089ebc6f87335ebc1c9357a21cd64196ce6044",
+    "release.bin": "6467f0afe1d1b97075dfa28430c903fa42ce628c48a33f67d927a50dc28e0dac",
+    "lock_request.bin": "cb0e1269d38f17b8013792a6c059f6d41beb7764bdcf1730d8a2abc93920da3a",
+    "release_request.bin": "4cd1576c1a86dd185cd4cd5f4cf9f80411da0673d18a6bb0b043c8c4534d1f55",
+    "metadata.bin": "c7819d4d07ef8812b4427251a1fb4555bf06c5fc42cf5104fcdcd42bda3d6780",
+    "metadata_after.bin": "c7819d4d07ef8812b4427251a1fb4555bf06c5fc42cf5104fcdcd42bda3d6780",
+    "capture.bin": "9dc858594588b7bfc79066a78fb96fc6ec5542220dbba766b74edce377a45c75",
+    "capture_second.bin": "9dc858594588b7bfc79066a78fb96fc6ec5542220dbba766b74edce377a45c75"
+  }
+}

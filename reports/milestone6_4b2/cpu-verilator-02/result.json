@@ -1,0 +1,243 @@
+{
+  "result": "PASS",
+  "origin": "SIMULATED",
+  "captures": 9,
+  "unique_configurations": 6,
+  "samples_compared": 9216,
+  "comparisons": [
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 1,
+      "config_id": 1,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 2,
+      "config_id": 4,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 3,
+      "config_id": 7,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 4,
+      "config_id": 10,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 5,
+      "config_id": 13,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 6,
+      "config_id": 16,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 7,
+      "config_id": 19,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 8,
+      "config_id": 22,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    },
+    {
+      "result": "PASS",
+      "origin": "SIMULATED",
+      "samples": 1024,
+      "generation": 11,
+      "config_id": 39,
+      "alignment_offset": 0,
+      "mismatches": {
+        "I": 0,
+        "Q": 0,
+        "valid": 0,
+        "chirp_start": 0,
+        "chirp_end": 0
+      },
+      "mismatched_records": 0,
+      "max_absolute_error": [
+        0,
+        0
+      ],
+      "rms_error": [
+        0.0,
+        0.0
+      ],
+      "raw_equality": true,
+      "qualification": "Offline simulation evidence"
+    }
+  ]
+}

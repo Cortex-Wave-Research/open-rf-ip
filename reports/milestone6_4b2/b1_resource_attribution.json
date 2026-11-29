@@ -1,0 +1,81 @@
+{
+  "method": "retained mapped-cell name prefixes; optimization can move cells; not isolated marginal cost",
+  "groups": {
+    "other_or_generated": {
+      "$scopeinfo": 2,
+      "FD1P3IX": 38,
+      "LUT4": 1252,
+      "WIDEFN9": 72,
+      "IB": 1,
+      "CCU2": 4,
+      "OB": 2,
+      "INV": 4,
+      "BB": 1,
+      "FD1P3JX": 1
+    },
+    "core.commands": {
+      "$scopeinfo": 1,
+      "FD1P3IX": 2111,
+      "FD1P3JX": 5,
+      "LUT4": 2693,
+      "WIDEFN9": 598,
+      "CCU2": 42,
+      "IB": 1
+    },
+    "core.legacy": {
+      "$scopeinfo": 1,
+      "FD1P3IX": 32,
+      "LUT4": 147,
+      "WIDEFN9": 10,
+      "CCU2": 8,
+      "INV": 1,
+      "FD1P3JX": 4
+    },
+    "core.mailbox_regs": {
+      "$scopeinfo": 1,
+      "FD1P3IX": 2631,
+      "WIDEFN9": 971,
+      "LUT4": 1683,
+      "CCU2": 17
+    },
+    "core.store": {
+      "$scopeinfo": 1,
+      "FD1P3IX": 13,
+      "LUT4": 26,
+      "CCU2": 23,
+      "PDPSC16K": 2
+    },
+    "core.system.controlled": {
+      "$scopeinfo": 8,
+      "FD1P3IX": 749,
+      "INV": 5,
+      "LUT4": 757,
+      "WIDEFN9": 105,
+      "CCU2": 85,
+      "FD1P3JX": 1,
+      "DP16K": 1
+    },
+    "core.system.cpu": {
+      "$scopeinfo": 3,
+      "VLO": 1,
+      "FD1P3IX": 511,
+      "FD1P3DX": 45,
+      "LUT4": 537,
+      "WIDEFN9": 146,
+      "CCU2": 72,
+      "FD1P3BX": 2,
+      "DPR16X4": 32,
+      "VHI": 1
+    },
+    "core.system.memory_bus": {
+      "$scopeinfo": 2,
+      "FD1P3IX": 182,
+      "WIDEFN9": 590,
+      "LUT4": 3050,
+      "INV": 4,
+      "FD1P3JX": 6,
+      "CCU2": 21,
+      "DPR16X4": 128
+    }
+  }
+}

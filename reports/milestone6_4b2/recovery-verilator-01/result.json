@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "origin": "SIMULATED",
+  "observation": "direct capture RAM, not host readback",
+  "captures": 2,
+  "samples_compared": 2048,
+  "all_mismatches": 0,
+  "duplicate_no_reexecute": true,
+  "locked_abort_rejected": true,
+  "abort_recovery": true
+}

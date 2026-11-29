@@ -1,0 +1,20 @@
+{
+  "method": "manual compiled disassembly direct-call graph review; no dynamic stack high-water claim",
+  "frame_bytes": {
+    "main": 192,
+    "reply": 160,
+    "crc": 16,
+    "apply": 48,
+    "reset_wave": 0,
+    "start": 0
+  },
+  "deepest_chain": [
+    "main",
+    "reply",
+    "crc"
+  ],
+  "maximum_direct_call_stack_bytes": 368,
+  "bss_bytes": 304,
+  "ram_bytes": 1024,
+  "unused_gap_bytes": 352
+}
