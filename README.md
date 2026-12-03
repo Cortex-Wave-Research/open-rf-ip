@@ -4,9 +4,115 @@ The RTL is written in portable SystemVerilog with no vendor primitives or propri
 
 Both the compact and high-purity implementations have been physically validated on an LIFCL-40-EVN FPGA. Each validation includes direct capture of 1,024 hardware-generated I/Q samples and exact comparison against an independent Python reference model with zero I/Q/control mismatches and zero alignment offset.
 
-The project is intended as an open foundation for experimentation with FPGA-based RF signal generation, radar waveform synthesis, spectral-purity optimization, arbitrary waveform generation, and future parallel high-bandwidth architectures.# open-rf-ip
+The project is intended as an open foundation for experimentation with FPGA-based RF signal generation, radar waveform synthesis, spectral-purity optimization, arbitrary waveform generation, and future parallel high-bandwidth architectures.
+
+# open-rf-ip
 
 Open-source, vendor-independent **SystemVerilog soft IP for FPGA-based RF waveform generation, DDS/NCO signal synthesis, and FMCW chirp generation**. The project is verified against independent Python reference models and physically validated on a Lattice CrossLink-NX LIFCL-40-EVN FPGA.
+
+## Milestone 6.4C — Physical Runtime FPGA Waveform Reconfiguration
+
+### Three Frequencies. One FPGA Bitstream. Zero I/Q Mismatches.
+
+Three owner-operated **digital FPGA captures** passed exact independent Python
+comparison: **500 kHz → 1 MHz → 2 MHz**, 3,072 complex I/Q samples in total.
+The owner loaded the experimental watchdog image into SRAM once and reports no
+reflashing between captures. Saved session journals, command sequencing and linked
+acknowledgments support that continuity; there was no independent continuous
+programming audit or cryptographic hardware identity verification.
+
+VexRiscv changes runtime control registers through Wishbone; selecting another
+frequency does not replace FPGA configuration memory. Each configuration performs
+a deliberate local waveform reset to phase zero, not phase-continuous retuning.
+
+```mermaid
+flowchart LR
+    H[Ubuntu host] --> U[FT2232H I²C]
+    subgraph FPGA[Lattice CrossLink-NX FPGA]
+      M[Command mailbox] --> V[VexRiscv RISC-V]
+      V --> W[Wishbone / runtime registers]
+      W --> N[Programmable NCO]
+      N --> I[Signed 14-bit digital I/Q]
+      I --> C[Capture RAM / readback]
+    end
+    U --> M
+    C --> U
+    U --> P[Independent Python verification]
+```
+
+| Frequency | Complex samples | Generation / config ID | I/Q mismatches | Verification |
+| --- | ---: | --- | ---: | --- |
+| 500 kHz | 1,024 | 1 / 1 | 0 | PASS |
+| 1 MHz | 1,024 | 2 / 4 | 0 | PASS |
+| 2 MHz | 1,024 | 3 / 7 | 0 | PASS |
+| Total | 3,072 | — | 0 | PASS |
+
+All valid/start/end flags match; alignment offset, maximum error and RMS error
+are zero. The sample clock is nominally 12 MHz. Only 1,024 samples per
+configuration were captured; full 10,000-sample sweeps are not physically verified.
+No analog RF output, physical SFDR or phase noise was measured. The **100 ms I²C
+watchdog remains experimental**, not production qualified. Physical runtime FMCW
+chirp verification is planned for **Milestone 6.5**, not completed work.
+
+See the [milestone report](reports/milestone6_4c13_physical_runtime_release.md),
+[public raw capture dataset](examples/physical_runtime/README.md) and
+[complete figure methodology](reports/milestone6_4c13/visualizations/README.md).
+
+## Physical FPGA Verification Gallery
+
+[![Runtime FPGA verification](reports/milestone6_4c13/visualizations/fig07_linkedin_fpga_runtime.png)](reports/milestone6_4c13/visualizations/fig07_linkedin_fpga_runtime.png)
+
+All seven figures below use saved physical captures or independently calculated
+references. Click any image for full resolution.
+
+<details>
+<summary>Open the complete seven-figure engineering gallery</summary>
+
+### Runtime frequency reconfiguration
+
+[![Runtime frequency reconfiguration](reports/milestone6_4c13/visualizations/fig01_physical_runtime_frequencies.png)](reports/milestone6_4c13/visualizations/fig01_physical_runtime_frequencies.png)
+
+Three captured digital I/Q waveforms on a common nominal time axis.
+
+### Physical FPGA versus Python
+
+[![Physical FPGA versus Python](reports/milestone6_4c13/visualizations/fig02_hardware_vs_python.png)](reports/milestone6_4c13/visualizations/fig02_hardware_vs_python.png)
+
+Physical samples overlaid with independently computed Python references.
+
+### Digital I/Q constellations
+
+[![Digital I/Q constellations](reports/milestone6_4c13/visualizations/fig03_iq_constellations.png)](reports/milestone6_4c13/visualizations/fig03_iq_constellations.png)
+
+Captured signed 14-bit digital codes; no analog modulation-quality claim.
+
+### Exact numerical verification
+
+[![Exact numerical verification](reports/milestone6_4c13/visualizations/fig04_numerical_error.png)](reports/milestone6_4c13/visualizations/fig04_numerical_error.png)
+
+All 3,072 complex records have zero integer error and zero flag mismatches.
+
+### Runtime configuration timeline
+
+[![Runtime configuration timeline](reports/milestone6_4c13/visualizations/fig05_runtime_configuration_timeline.png)](reports/milestone6_4c13/visualizations/fig05_runtime_configuration_timeline.png)
+
+Recorded command order, generations and configuration IDs; spacing is not elapsed time.
+
+### Engineering verification dashboard
+
+[![Engineering verification dashboard](reports/milestone6_4c13/visualizations/fig06_engineering_summary.png)](reports/milestone6_4c13/visualizations/fig06_engineering_summary.png)
+
+Verified digital-path totals and the experimental watchdog architecture.
+
+### Runtime verification infographic
+
+[![Runtime verification infographic](reports/milestone6_4c13/visualizations/fig07_linkedin_fpga_runtime.png)](reports/milestone6_4c13/visualizations/fig07_linkedin_fpga_runtime.png)
+
+Summary of owner-operated physical captures with explicit provenance qualifications.
+
+</details>
+
+[Optional conceptual combined poster](reports/milestone6_4c13/visualizations/fig08_combined_runtime_overview.png) (1672 × 941; illustrative, not numerical evidence).
 
 ## Overview
 
@@ -32,7 +138,7 @@ The project is intended as an open foundation for experimentation with FPGA-base
 
 Compact mode remains available with its validated numerical and timing behavior and small resource footprint. Select high-purity mode with `HIGH_PURITY=1` on `rf_nco_mode` or `rf_chirp_nco_mode` at elaboration. Both are vendor-independent, deterministic, and dither-off. See the [compact architecture](docs/architecture.md) and [high-purity architecture and latency contract](docs/high_purity_nco.md).
 
-## Current status
+## Earlier verified milestone — 5 / 5A
 
 **Milestone 5 / 5A — PHYSICAL HIGH-PURITY FPGA DIGITAL WAVEFORM VALIDATION: BIT-EXACT PASS.**
 

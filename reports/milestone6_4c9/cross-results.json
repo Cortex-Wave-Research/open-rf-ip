@@ -1,0 +1,304 @@
+{
+  "result": "PASS",
+  "cases": 11,
+  "identical_all_frames": true,
+  "details": [
+    {
+      "case": 0,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 2,
+          "pointer_complete": 1,
+          "owned_start": 1,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 0,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 262,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    },
+    {
+      "case": 1,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 2,
+          "pointer_complete": 1,
+          "owned_start": 1,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 0,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 262,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    },
+    {
+      "case": 2,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 2,
+          "pointer_complete": 1,
+          "owned_start": 1,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 0,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 262,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    },
+    {
+      "case": 3,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 2,
+          "pointer_complete": 1,
+          "owned_start": 1,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 0,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 262,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    },
+    {
+      "case": 4,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 2,
+          "pointer_complete": 1,
+          "owned_start": 1,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 0,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 262,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    },
+    {
+      "case": 5,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 4,
+          "pointer_complete": 2,
+          "owned_start": 2,
+          "read_accept": 2,
+          "status_snapshot": 2,
+          "byte_start": 129,
+          "byte_complete": 128,
+          "watchdog": 1,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 1023,
+        "event_cycles": 268,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 7,
+        "last_fault_idle_cycles": 1199999,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 2
+    },
+    {
+      "case": 6,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 3,
+          "pointer_complete": 1,
+          "owned_start": 2,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 0,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 264,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    },
+    {
+      "case": 7,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 3,
+          "pointer_complete": 1,
+          "owned_start": 1,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 0,
+          "owned_stop": 2,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 264,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    },
+    {
+      "case": 8,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 4,
+          "pointer_complete": 2,
+          "owned_start": 2,
+          "read_accept": 2,
+          "status_snapshot": 2,
+          "byte_start": 256,
+          "byte_complete": 256,
+          "watchdog": 0,
+          "owned_stop": 2,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 523,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 2
+    },
+    {
+      "case": 9,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 4,
+          "pointer_complete": 2,
+          "owned_start": 2,
+          "read_accept": 2,
+          "status_snapshot": 2,
+          "byte_start": 256,
+          "byte_complete": 256,
+          "watchdog": 0,
+          "owned_stop": 2,
+          "sampled_reset": 1
+        },
+        "sticky": 895,
+        "event_cycles": 523,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 2
+    },
+    {
+      "case": 10,
+      "diagnostic": {
+        "diagnostic_version": 2,
+        "counters": {
+          "address_accept": 3,
+          "pointer_complete": 2,
+          "owned_start": 1,
+          "read_accept": 1,
+          "status_snapshot": 1,
+          "byte_start": 128,
+          "byte_complete": 128,
+          "watchdog": 1,
+          "owned_stop": 1,
+          "sampled_reset": 1
+        },
+        "sticky": 1023,
+        "event_cycles": 265,
+        "last_pointer": 4735,
+        "last_event_state": 0,
+        "last_fault_state": 4,
+        "last_fault_idle_cycles": 1199999,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      },
+      "status_frames": 1
+    }
+  ]
+}

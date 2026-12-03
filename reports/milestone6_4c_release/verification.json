@@ -1,0 +1,62 @@
+{
+  "result": "PASS",
+  "hardware_access": false,
+  "selected_tests": {
+    "local_before_url_tests": 255,
+    "public_export_before_url_tests": 255,
+    "url_tests": 2,
+    "final_public_export": 257,
+    "final_seconds": 30.54
+  },
+  "physical_capture_recomparison": {
+    "config_ids": [
+      1,
+      4,
+      7
+    ],
+    "generations": [
+      1,
+      2,
+      3
+    ],
+    "samples": [
+      1024,
+      1024,
+      1024
+    ],
+    "total_complex_samples": 3072,
+    "iq_mismatches": 0,
+    "flag_mismatches": 0,
+    "alignment_offset": 0,
+    "max_absolute_error": [
+      0,
+      0
+    ],
+    "rms_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "preservation": {
+    "original_physical_inputs": "PASS",
+    "original_seven_png_hashes": "PASS",
+    "three_bitstreams": "PASS",
+    "published_protected_source_and_evidence_files": 44,
+    "c9_recorded_fpga_source_hashes": 7
+  },
+  "historical_build": {
+    "rerun": false,
+    "comb": 13994,
+    "ff": 7175,
+    "ebr": 4,
+    "fmax_mhz": 81.57272338867188,
+    "setup_margin_ns": 71.0743335297437
+  },
+  "limitations": [
+    "Owner-reported hardware and no-reflash provenance, not authenticated hardware identity",
+    "Nominal 12 MHz; first 1024 samples per tone only",
+    "Experimental watchdog; no analog RF claims",
+    "Full plotter/journal audit requires private retained inputs",
+    "Optional poster is conceptual, 1672x941"
+  ]
+}

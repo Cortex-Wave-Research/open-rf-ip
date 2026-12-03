@@ -1,0 +1,150 @@
+--- fpga/lifcl40/runtime_diagnostic/diagnostic_command_i2c.sv
++++ fpga/lifcl40/runtime_watchdog/watchdog_command_i2c.sv
+@@ -1,6 +1,6 @@
+ // Independent 0x2b target; legacy 0x2a remains unchanged. All logic uses clk.
+-module diagnostic_command_i2c #(
+-    parameter integer TIMEOUT_CYCLES=120000
++module watchdog_command_i2c #(
++    parameter integer TIMEOUT_CYCLES=1200000
+ )(
+     input logic clk,rst,scl,sda_in,ready,
+     input logic [1023:0] result_data,status_data,
+@@ -9,7 +9,7 @@
+     output logic [8:0] dbg_events,
+     output wire [3:0] dbg_state,
+     output wire [15:0] dbg_pointer,
+-    output wire [16:0] dbg_idle,
++    output wire [31:0] dbg_idle,
+     output logic [1:0] diagnostic
+ );
+     logic [2:0] sc,sd;
+@@ -27,7 +27,14 @@
+     logic [511:0] staging;
+     logic [1023:0] snapshot;
+     logic master_more,writing;
+-    logic [16:0] idle_count;
++    // Supported 1..12000000 clocks (up to 1 nominal second at 12 MHz).
++    // No unsigned conversion may turn negative/zero into a huge timeout.
++    localparam integer TIMEOUT_WIDTH=TIMEOUT_CYCLES>1 ? $clog2(TIMEOUT_CYCLES) : 1;
++    localparam logic [TIMEOUT_WIDTH-1:0] TIMEOUT_LIMIT=TIMEOUT_WIDTH'(TIMEOUT_CYCLES-1);
++    if(TIMEOUT_CYCLES<1 || TIMEOUT_CYCLES>12000000)begin : invalid_timeout
++        initial $fatal(1,"TIMEOUT_CYCLES must be in 1..12000000");
++    end
++    logic [TIMEOUT_WIDTH-1:0] idle_count;
+     wire [7:0] received={shift[6:0],sd[2]};
+     logic [7:0] tx_byte;
+     always_comb begin
+@@ -55,7 +62,7 @@
+                     end else diagnostic<=1;
+                 end
+                 writing<=0;state<=IDLE;sda_low<=0;
+-            end else if(idle_count==17'(TIMEOUT_CYCLES-1) && state!=IDLE) begin
++            end else if(idle_count==TIMEOUT_LIMIT && state!=IDLE) begin
+                 diagnostic<=2;writing<=0;state<=IDLE;sda_low<=0;idle_count<=0;
+             end else case(state)
+                 ADDRESS,HI,LO,RX: if(rise) begin
+@@ -112,10 +119,10 @@
+     end
+     // Observation only: no assignments to original target registers.
+     logic dbg_owned=0;
+-    wire dbg_timeout=idle_count==17'(TIMEOUT_CYCLES-1) && state!=IDLE;
++    wire dbg_timeout=idle_count==TIMEOUT_LIMIT && state!=IDLE;
+     assign dbg_state=state;
+     assign dbg_pointer=pointer;
+-    assign dbg_idle=idle_count;
++    assign dbg_idle=32'(idle_count);
+     always_comb begin
+         dbg_events=0;
+         if(!rst)begin
+--- fpga/lifcl40/runtime_diagnostic/i2c_diagnostic_bank.sv
++++ fpga/lifcl40/runtime_watchdog/watchdog_diagnostic_bank.sv
+@@ -1,11 +1,11 @@
+ // DIAGNOSTIC BUILD ONLY. Initialized on configuration, deliberately not cleared
+ // by system rst: sample reset assertions and preserve fault evidence across rst.
+-module i2c_diagnostic_bank(
++module watchdog_diagnostic_bank(
+  input logic clk,rst,
+  input logic [8:0] dbg_events,
+  input logic [3:0] dbg_state,
+  input logic [15:0] dbg_pointer,
+- input logic [16:0] dbg_idle,
++ input logic [31:0] dbg_idle,
+  input logic [12:0] byte_address,
+  output logic [7:0] read_data
+ );
+@@ -15,7 +15,7 @@
+  logic was_reset=0;
+  logic [15:0] last_pointer=0;
+  logic [3:0] last_state=0,fault_state=0;
+- logic [16:0] fault_idle=0;
++ logic [31:0] fault_idle=0;
+  logic [511:0] snapshot=0;
+  logic [511:0] live;
+  wire [9:0] events={rst && !was_reset,dbg_events};
+@@ -23,13 +23,13 @@
+  always_comb begin
+   live=0;
+   live[0+:32]=32'h37324449; // ID27
+-  live[32+:16]=16'd1;live[48+:16]=16'd64;
++  live[32+:16]=16'd2;live[48+:16]=16'd64;
+   live[64+:10]=sticky;
+   live[96+:32]=sequence_count;
+   for(integer n=0;n<10;n=n+1)live[128+16*n+:16]=counters[n];
+   live[288+:16]=last_pointer;
+   live[304+:4]=last_state;live[312+:4]=fault_state;
+-  live[320+:17]=fault_idle;
++  live[320+:32]=fault_idle;
+   read_data=snapshot[8*byte_address[5:0]+:8];
+  end
+  always_ff @(posedge clk)begin
+--- fpga/lifcl40/runtime_diagnostic/diagnostic_core.sv
++++ fpga/lifcl40/runtime_watchdog/watchdog_core.sv
+@@ -1,4 +1,4 @@
+-module diagnostic_core (
++module watchdog_core (
+     input logic clk,rst,scl,sda_in,
+     output logic sda_low,led0,led1
+ );
+@@ -22,9 +22,9 @@
+     logic [8:0] dbg_events;
+     logic [3:0] dbg_state;
+     logic [15:0] dbg_pointer;
+-    logic [16:0] dbg_idle;
++    logic [31:0] dbg_idle;
+     logic [7:0] dbg_data;
+-    i2c_diagnostic_bank monitor(.read_data(dbg_data),.*);
++    watchdog_diagnostic_bank monitor(.read_data(dbg_data),.*);
+     logic cmd_low,legacy_low,done,error,capture_active;
+     logic [31:0] command_rdata,capture_rdata;
+     logic command_error,capture_bus_error;
+@@ -33,13 +33,13 @@
+     assign peripheral_error=capture_select ? capture_bus_error : command_error;
+     logic [12:0] byte_address;
+     logic [7:0] read_data,capture_data;
+-    runtime_system #(.ROM_FILE("build/lifcl40/runtime_diagnostic/firmware-build/firmware.hex")) system(.*);
++    runtime_system #(.ROM_FILE("build/lifcl40/runtime_watchdog/firmware-build/firmware.hex")) system(.*);
+     capture_command_mailbox mailbox_regs(.req(peripheral_req && !capture_select),.we(peripheral_we),
+         .addr(peripheral_addr),.wdata(peripheral_wdata),.rdata(command_rdata),
+         .access_ok(peripheral_access_ok),.error(command_error),
+         .capture_active(capture_active),.capture_done(done),
+         .capture_bus_fault(capture_fault),.fault(command_fault),.epoch(unused_epoch),.command_state(unused_command_state),.*);
+-    diagnostic_command_i2c commands(.ready(!pending && !frame_valid),.sda_low(cmd_low),.*);
++    watchdog_command_i2c commands(.ready(!pending && !frame_valid),.sda_low(cmd_low),.*);
+     capture_i2c legacy(.sda_low(legacy_low),.*);
+     capture_session capture(.req(peripheral_req && capture_select),.we(peripheral_we),
+         .addr(peripheral_addr),.wdata(peripheral_wdata),.access_ok(peripheral_access_ok),
+--- fpga/lifcl40/runtime_diagnostic/diagnostic_top.sv
++++ fpga/lifcl40/runtime_watchdog/watchdog_top.sv
+@@ -1,4 +1,4 @@
+-module diagnostic_top(input logic clk_12mhz,scl,inout wire sda,output logic led0,led1);
++module watchdog_top(input logic clk_12mhz,scl,inout wire sda,output logic led0,led1);
+     logic [2:0] reset_count=0;
+     logic system_reset=1;
+     always_ff @(posedge clk_12mhz)begin
+@@ -7,5 +7,5 @@
+     end
+     logic sda_low;
+     assign sda=sda_low ? 1'b0 : 1'bz;
+-    diagnostic_core core(.clk(clk_12mhz),.rst(system_reset),.scl(scl),.sda_in(sda),.*);
++    watchdog_core core(.clk(clk_12mhz),.rst(system_reset),.scl(scl),.sda_in(sda),.*);
+ endmodule

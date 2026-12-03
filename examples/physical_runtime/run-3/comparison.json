@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "origin": "HARDWARE_READBACK",
+  "samples": 1024,
+  "generation": 3,
+  "config_id": 7,
+  "alignment_offset": 0,
+  "mismatches": {
+    "I": 0,
+    "Q": 0,
+    "valid": 0,
+    "chirp_start": 0,
+    "chirp_end": 0
+  },
+  "mismatched_records": 0,
+  "max_absolute_error": [
+    0,
+    0
+  ],
+  "rms_error": [
+    0.0,
+    0.0
+  ],
+  "raw_equality": true,
+  "qualification": "Owner acquisition provenance required; bytes alone do not authenticate physical hardware"
+}

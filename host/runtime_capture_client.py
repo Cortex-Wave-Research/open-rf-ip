@@ -12,6 +12,8 @@ import json
 from pathlib import Path
 from host.runtime_capture_protocol import Op,State,Error,encode,decode_result,decode_status,decode_metadata,decode_feature
 
+from host.identification_diagnostics import decode_identification
+
 class CommandRejected(RuntimeError):
     def __init__(self,result):self.result=result;super().__init__(f'command {result["sequence"]}: {result["error"].name}')
 
@@ -26,8 +28,8 @@ class Client:
         if self.busy:raise RuntimeError('client already executing')
         self.busy=True
         try:
-            feature=decode_feature(await self.t.read(0x2a,0x1180,16))
-            status=decode_status(await self.t.read(0x2b,0x1200,128))
+            feature=decode_identification(await self.t.read(0x2a,0x1180,16),0x2a,0x1180,decode_feature)
+            status=decode_identification(await self.t.read(0x2b,0x1200,128),0x2b,0x1200,decode_status)
             if not status['ready'] or status['fault']:raise RuntimeError('firmware not ready')
             return dict(feature=feature,status=status)
         finally:self.busy=False

@@ -1,0 +1,164 @@
+{
+  "label": "EXPERIMENTAL WATCHDOG BUILD \u2014 NOT PRODUCTION VERIFIED",
+  "timeout_cycles": 1200000,
+  "timeout_width": 21,
+  "diagnostic_version": 2,
+  "bitstream_sha256": "21ce404b8ce75096c0c52afe2aab4396a2250641d1de2795e06c6cf86cbc933e",
+  "baseline_preserved": true,
+  "firmware_equal": true,
+  "pack_roundtrip": true,
+  "pins": {
+    "sda_BB_B": "E20",
+    "led1_OB_O": "F13",
+    "led0_OB_O": "E17",
+    "core.commands.scl_IB_O": "F20",
+    "core.capture.clk_IB_O": "L13"
+  },
+  "fmax_mhz": 81.57272338867188,
+  "setup_margin_ns": 71.0743335297437,
+  "utilization": {
+    "ACC54_CORE": {
+      "available": 28,
+      "used": 0
+    },
+    "CONFIG_CLKRST_CORE": {
+      "available": 1,
+      "used": 0
+    },
+    "CONFIG_HSE_CORE": {
+      "available": 1,
+      "used": 0
+    },
+    "CONFIG_LMMI_CORE": {
+      "available": 1,
+      "used": 0
+    },
+    "CONFIG_MULTIBOOT_CORE": {
+      "available": 1,
+      "used": 0
+    },
+    "DCC": {
+      "available": 62,
+      "used": 1
+    },
+    "DCS": {
+      "available": 1,
+      "used": 0
+    },
+    "DDRDLL_CORE": {
+      "available": 2,
+      "used": 0
+    },
+    "DIFFIO18_CORE": {
+      "available": 37,
+      "used": 0
+    },
+    "DPHY_CORE": {
+      "available": 2,
+      "used": 0
+    },
+    "DQSBUF_CORE": {
+      "available": 4,
+      "used": 0
+    },
+    "ECLKDIV_CORE": {
+      "available": 12,
+      "used": 0
+    },
+    "ECLKSYNC_CORE": {
+      "available": 12,
+      "used": 0
+    },
+    "IOLOGIC": {
+      "available": 74,
+      "used": 0
+    },
+    "LRAM_CORE": {
+      "available": 2,
+      "used": 0
+    },
+    "MULT18X36_CORE": {
+      "available": 28,
+      "used": 0
+    },
+    "MULT18_CORE": {
+      "available": 56,
+      "used": 0
+    },
+    "MULT36_CORE": {
+      "available": 14,
+      "used": 0
+    },
+    "MULT9_CORE": {
+      "available": 112,
+      "used": 0
+    },
+    "OSC_CORE": {
+      "available": 1,
+      "used": 0
+    },
+    "OXIDE_COMB": {
+      "available": 32256,
+      "used": 13994
+    },
+    "OXIDE_EBR": {
+      "available": 84,
+      "used": 4
+    },
+    "OXIDE_FF": {
+      "available": 32256,
+      "used": 7175
+    },
+    "PLL_CORE": {
+      "available": 3,
+      "used": 0
+    },
+    "PREADD9_CORE": {
+      "available": 112,
+      "used": 0
+    },
+    "RAMW": {
+      "available": 4032,
+      "used": 160
+    },
+    "REG18_CORE": {
+      "available": 112,
+      "used": 0
+    },
+    "SEIO18_CORE": {
+      "available": 74,
+      "used": 0
+    },
+    "SEIO33_CORE": {
+      "available": 111,
+      "used": 5
+    },
+    "SIOLOGIC": {
+      "available": 110,
+      "used": 0
+    },
+    "VCC_DRV": {
+      "available": 86,
+      "used": 1
+    }
+  },
+  "mapped_types": {
+    "$scopeinfo": 21,
+    "FD1P3IX": 7111,
+    "WIDEFN9": 1399,
+    "LUT4": 9643,
+    "IB": 2,
+    "CCU2": 451,
+    "PDPSC16K": 3,
+    "FD1P3JX": 17,
+    "INV": 15,
+    "DP16K": 1,
+    "VLO": 1,
+    "FD1P3DX": 45,
+    "FD1P3BX": 2,
+    "DPR16X4": 160,
+    "VHI": 1,
+    "OB": 2,
+    "BB": 1
+  }
+}

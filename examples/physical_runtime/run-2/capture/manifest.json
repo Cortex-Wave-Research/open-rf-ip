@@ -1,0 +1,19 @@
+{
+  "schema": "RCAP-EVIDENCE-1",
+  "origin": "HARDWARE_READBACK",
+  "session": 64110001,
+  "generation": 2,
+  "config_id": 4,
+  "sha256": {
+    "request.bin": "e118bc610ec6e6ef8e997b74fbe206524e0c826b48ba7b7f4edcbe47425e2346",
+    "applied.bin": "015cd92ef1ab60e42a839cb6ffb2d094123d8cbc10bc3f1aaedb46fc18ffd79f",
+    "lock.bin": "663e43e0f19b162f069e934ec0bf23a94aa51ca23807bbb5c38d31c7e3731db8",
+    "release.bin": "709dfab08772aac9c6f61da0f27fc7bac0bebe58f0ea188149771b031fe1ee38",
+    "lock_request.bin": "1fb0084762b207045e4587e4518a545f96f03a4dad059b4524a2bdd49de74f2f",
+    "release_request.bin": "8be9ce91ad8da34b32de8f28331e4761dcf379b758d161099cf83cd61559cdf4",
+    "metadata.bin": "f94af50f86ad6fb3d3eaef792c55e08921055636463b1499faeb3af201e69bf7",
+    "metadata_after.bin": "f94af50f86ad6fb3d3eaef792c55e08921055636463b1499faeb3af201e69bf7",
+    "capture.bin": "9c04039974c6bfbf46585ecb5eefdd5242d8f1aeae09acfbb8813b23e94e8b6d",
+    "capture_second.bin": "9c04039974c6bfbf46585ecb5eefdd5242d8f1aeae09acfbb8813b23e94e8b6d"
+  }
+}

@@ -1,0 +1,4 @@
+# Optional physical transport dependencies; installing does not open hardware.
+# Versions inspected during offline M6.4C.1 preparation.
+pyftdi==0.57.2
+pyusb==1.3.1

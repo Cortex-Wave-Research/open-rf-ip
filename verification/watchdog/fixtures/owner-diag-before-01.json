@@ -1,0 +1,56 @@
+{
+  "qualification": "Public extraction of owner-reported C8 diagnostic responses; USB identity and host metadata omitted. Original retained locally.",
+  "original_sha256": "1e4e1f0722232f31140e846b1040813a7918b6264e9b1f849b9e93e901e74559",
+  "reads": [
+    {
+      "response_hex": "49 44 32 37 01 00 40 00 00 02 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "decoded": {
+        "counters": {
+          "address_accept": 0,
+          "pointer_complete": 0,
+          "owned_start": 0,
+          "read_accept": 0,
+          "status_snapshot": 0,
+          "byte_start": 0,
+          "byte_complete": 0,
+          "watchdog": 0,
+          "owned_stop": 0,
+          "sampled_reset": 1
+        },
+        "sticky": 512,
+        "event_cycles": 1,
+        "last_pointer": 0,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      }
+    },
+    {
+      "response_hex": "49 44 32 37 01 00 40 00 00 02 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "decoded": {
+        "counters": {
+          "address_accept": 0,
+          "pointer_complete": 0,
+          "owned_start": 0,
+          "read_accept": 0,
+          "status_snapshot": 0,
+          "byte_start": 0,
+          "byte_complete": 0,
+          "watchdog": 0,
+          "owned_stop": 0,
+          "sampled_reset": 1
+        },
+        "sticky": 512,
+        "event_cycles": 1,
+        "last_pointer": 0,
+        "last_event_state": 0,
+        "last_fault_state": 15,
+        "last_fault_idle_cycles": 0,
+        "reset_state_sentinel": 15,
+        "counter_saturation": 65535
+      }
+    }
+  ]
+}

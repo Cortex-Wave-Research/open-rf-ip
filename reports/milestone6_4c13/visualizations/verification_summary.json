@@ -1,0 +1,429 @@
+{
+  "result": "PASS",
+  "origin": "HARDWARE_READBACK",
+  "total_complex_samples": 3072,
+  "total_scalar_iq_values": 6144,
+  "aggregate": {
+    "mismatches": {
+      "I": 0,
+      "Q": 0,
+      "valid": 0,
+      "chirp_start": 0,
+      "chirp_end": 0
+    },
+    "mismatched_records": 0,
+    "max_absolute_error": [
+      0,
+      0
+    ],
+    "rms_error": [
+      0.0,
+      0.0
+    ],
+    "alignment_offset": 0
+  },
+  "captures": [
+    {
+      "run": "reports/milestone6_4c11/owner-run-01",
+      "capture": "reports/milestone6_4c11/owner-run-01/500khz/capture",
+      "session": 64110001,
+      "generation": 1,
+      "config_id": 1,
+      "epoch": 1,
+      "tuning_word": 178956971,
+      "step": 0,
+      "length": 10000,
+      "repeat": true,
+      "enabled": true,
+      "phase": 0,
+      "sample_clock_hz_nominal": 12000000,
+      "frequency_hz_calculated": 500000.0009313226,
+      "frequency_hz_exact": "8388608015625/16777216",
+      "comparison": {
+        "result": "PASS",
+        "origin": "HARDWARE_READBACK",
+        "samples": 1024,
+        "generation": 1,
+        "config_id": 1,
+        "alignment_offset": 0,
+        "mismatches": {
+          "I": 0,
+          "Q": 0,
+          "valid": 0,
+          "chirp_start": 0,
+          "chirp_end": 0
+        },
+        "mismatched_records": 0,
+        "max_absolute_error": [
+          0,
+          0
+        ],
+        "rms_error": [
+          0.0,
+          0.0
+        ],
+        "raw_equality": true,
+        "qualification": "Owner acquisition provenance required; bytes alone do not authenticate physical hardware"
+      },
+      "flag_counts": {
+        "valid": 1024,
+        "chirp_start": 1,
+        "chirp_end": 0
+      },
+      "acquisition_timestamp": null,
+      "journal_file_mtime_utc": "2026-12-02T16:30:18.310989+00:00",
+      "timestamp_qualification": "Filesystem modification time only; not acquisition timing",
+      "commands": [
+        {
+          "opcode": 1,
+          "sequence": 0
+        },
+        {
+          "opcode": 8,
+          "sequence": 1
+        },
+        {
+          "opcode": 9,
+          "sequence": 2
+        },
+        {
+          "opcode": 10,
+          "sequence": 3
+        }
+      ]
+    },
+    {
+      "run": "reports/milestone6_4c11/owner-run-02",
+      "capture": "reports/milestone6_4c11/owner-run-02/1000khz/capture",
+      "session": 64110001,
+      "generation": 2,
+      "config_id": 4,
+      "epoch": 2,
+      "tuning_word": 357913941,
+      "step": 0,
+      "length": 10000,
+      "repeat": true,
+      "enabled": true,
+      "phase": 0,
+      "sample_clock_hz_nominal": 12000000,
+      "frequency_hz_calculated": 999999.9990686774,
+      "frequency_hz_exact": "16777215984375/16777216",
+      "comparison": {
+        "result": "PASS",
+        "origin": "HARDWARE_READBACK",
+        "samples": 1024,
+        "generation": 2,
+        "config_id": 4,
+        "alignment_offset": 0,
+        "mismatches": {
+          "I": 0,
+          "Q": 0,
+          "valid": 0,
+          "chirp_start": 0,
+          "chirp_end": 0
+        },
+        "mismatched_records": 0,
+        "max_absolute_error": [
+          0,
+          0
+        ],
+        "rms_error": [
+          0.0,
+          0.0
+        ],
+        "raw_equality": true,
+        "qualification": "Owner acquisition provenance required; bytes alone do not authenticate physical hardware"
+      },
+      "flag_counts": {
+        "valid": 1024,
+        "chirp_start": 1,
+        "chirp_end": 0
+      },
+      "acquisition_timestamp": null,
+      "journal_file_mtime_utc": "2026-12-02T16:54:59.658428+00:00",
+      "timestamp_qualification": "Filesystem modification time only; not acquisition timing",
+      "commands": [
+        {
+          "opcode": 8,
+          "sequence": 4
+        },
+        {
+          "opcode": 9,
+          "sequence": 5
+        },
+        {
+          "opcode": 10,
+          "sequence": 6
+        }
+      ]
+    },
+    {
+      "run": "reports/milestone6_4c11/owner-run-03",
+      "capture": "reports/milestone6_4c11/owner-run-03/2000khz/capture",
+      "session": 64110001,
+      "generation": 3,
+      "config_id": 7,
+      "epoch": 3,
+      "tuning_word": 715827883,
+      "step": 0,
+      "length": 10000,
+      "repeat": true,
+      "enabled": true,
+      "phase": 0,
+      "sample_clock_hz_nominal": 12000000,
+      "frequency_hz_calculated": 2000000.0009313226,
+      "frequency_hz_exact": "33554432015625/16777216",
+      "comparison": {
+        "result": "PASS",
+        "origin": "HARDWARE_READBACK",
+        "samples": 1024,
+        "generation": 3,
+        "config_id": 7,
+        "alignment_offset": 0,
+        "mismatches": {
+          "I": 0,
+          "Q": 0,
+          "valid": 0,
+          "chirp_start": 0,
+          "chirp_end": 0
+        },
+        "mismatched_records": 0,
+        "max_absolute_error": [
+          0,
+          0
+        ],
+        "rms_error": [
+          0.0,
+          0.0
+        ],
+        "raw_equality": true,
+        "qualification": "Owner acquisition provenance required; bytes alone do not authenticate physical hardware"
+      },
+      "flag_counts": {
+        "valid": 1024,
+        "chirp_start": 1,
+        "chirp_end": 0
+      },
+      "acquisition_timestamp": null,
+      "journal_file_mtime_utc": "2026-12-02T16:58:55.158974+00:00",
+      "timestamp_qualification": "Filesystem modification time only; not acquisition timing",
+      "commands": [
+        {
+          "opcode": 8,
+          "sequence": 7
+        },
+        {
+          "opcode": 9,
+          "sequence": 8
+        },
+        {
+          "opcode": 10,
+          "sequence": 9
+        }
+      ]
+    }
+  ],
+  "input_sha256": {
+    "models/python/chirp.py": "1b7741f97d17632f5dd417986dea2d7ce8e55d88a8d35a74709eb14e7cee4732",
+    "models/python/nco.py": "98fb7ab2d21bb9ac3d4b6a9ab86f3328c0532341fde7fa5a3d143764ebacbc7d",
+    "models/python/nco_lut.py": "1b4770fe6d04c0ebc71bfd34b312e2535a1b805cc1ca1f0ad8fb0b0c801d3769",
+    "analysis/verify_runtime_capture.py": "3ecd8c894308a8cf3535c71651ecc848d7b34f1995ef9c2083b680f4e0060873",
+    "host/runtime_capture_protocol.py": "0fee72fada58ac612f631754f0da6387316e020110a7e79a7eaf12171e737035",
+    "host/runtime_protocol.py": "d91c38a03de08438ec98749ef7c9c09201dd9114572d903d88f88f0d84706dfd",
+    "reports/milestone6_4c11/owner-run-01/state.json": "0b07e67fc2420d59cc98ae865b0635f9a51aa7d12adcb6497284b9f4cd892b9f",
+    "reports/milestone6_4c11/owner-run-01/owner.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/milestone6_4c11/owner-run-01/500khz/comparison.json": "eb61cd2b919f66f433fe71f33e736e6718c806388ed01ef200933f25c689a435",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0010-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0017-response.bin": "9425a0fdc83a40fea1c620f493df579c66819a9afe1b28c34c82eebcfa88acfe",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0022-response.bin": "178527b987853cef93609ccfc0ff93a161814670d0e9dc4acd8a0b65f8309e43",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0001-response.bin": "3f383e899eda8d2fc4136d558831f111a861c952a098fa680d84829806a6e739",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0018-response.bin": "9425a0fdc83a40fea1c620f493df579c66819a9afe1b28c34c82eebcfa88acfe",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0008-write-returned.json": "2685e7de90b4565971008893fb27971eaf204497ca187da08bdebf4a2b512baf",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0017-read-intent.json": "3c8ddc05a5466631ae3c6740de764aab293472efe9a6714abb190c212907bce7",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0009-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0000-profile.json": "7cf8455ed555676f01956d4434cd743e6ffdf4b7391c7ac53af14f43c044ddda",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0018-read-intent.json": "3c8ddc05a5466631ae3c6740de764aab293472efe9a6714abb190c212907bce7",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0015-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0023-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0019-response.bin": "569e13b9e2dab8290896ab043b7ac507bf6c3b6c4abadd37116abad52b42a2d0",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0005-response.bin": "1e8bd3620577e49ea5d0693fda15a010aa34dfb33b2ea242c400daadbf95a601",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0012-write-intent.json": "97c9464c1b343da34ecf57eb91d65e010b828906f7f6268007ceb7f0442576fe",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0006-response.bin": "e0ce64291981254d2cba6e6673e4a86efe33534409fee6f4a483aff399336bee",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0019-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0016-response.bin": "569e13b9e2dab8290896ab043b7ac507bf6c3b6c4abadd37116abad52b42a2d0",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0014-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0006-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0014-response.bin": "178527b987853cef93609ccfc0ff93a161814670d0e9dc4acd8a0b65f8309e43",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0002-response.bin": "d6f98d0cb586187d5e0711b0420b84f6a22a8fa992704eb93f7358aa31bd7c37",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0011-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0013-write-returned.json": "4a53e2f7bb49b048c7031351510c09f0394be09f89f026fd1c88e23019c70134",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0010-response.bin": "e9bc8168466dd93903bb54c91e6e1f71282b01dbee60b24b326dafc490523f33",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0009-response.bin": "178527b987853cef93609ccfc0ff93a161814670d0e9dc4acd8a0b65f8309e43",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0020-write-intent.json": "6a266a7df7697bc77fd483fc5c547622cb31b12a8899a37bff99ab5cb269955c",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0007-write-intent.json": "cd74996f9d24b9f9ac5a679b67a562f960e7a23011eb3305b4b85b27b52a16ca",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0023-response.bin": "79af0e7a4500467ba28030d56ab431010ef7f8340216f9c75c86bab80da0ef14",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0011-response.bin": "569e13b9e2dab8290896ab043b7ac507bf6c3b6c4abadd37116abad52b42a2d0",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0015-response.bin": "ad19cf75e5f697981cbc4c01e6ac79ae3ae93411134b5b26c8f257638acf8d60",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0001-read-intent.json": "4672df2ba6bca63a22331c82a7ca94253f66689e8cf97ea597b7a12c4d41b587",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0016-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0022-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0004-write-returned.json": "267caf0f9794c6b1f1fa1567a9e57aad0388ab98cb31f8a71c478aba1bad97f3",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0021-write-returned.json": "01b0bbac6d449cae08532575a4563039faacf2156c178cf4becb7967e6a2c3b3",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0003-write-intent.json": "7a67b1c43c27723f9ffde1967f0dd873b972916330cce2adeebe9fd8ae5ee0b9",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0002-read-intent.json": "e5005596107ee25bf94f5ae91b14343a4af24aceff529a101e335cf620996f85",
+    "reports/milestone6_4c11/owner-run-01/500khz/events/0005-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/capture_second.bin": "9425a0fdc83a40fea1c620f493df579c66819a9afe1b28c34c82eebcfa88acfe",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/release.bin": "79af0e7a4500467ba28030d56ab431010ef7f8340216f9c75c86bab80da0ef14",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/capture.csv": "1184c373d0d1d392cb72507ad2bbaba0a9d1afa986d6b26bbf317080697459f4",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/applied.bin": "e9bc8168466dd93903bb54c91e6e1f71282b01dbee60b24b326dafc490523f33",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/metadata.bin": "569e13b9e2dab8290896ab043b7ac507bf6c3b6c4abadd37116abad52b42a2d0",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/manifest.json": "dd51c1dfcd60d36504f2955999ba72701859a4f9f6329a44b1add56da637c9b6",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/request.bin": "daed53f714b9bf34f317db76dbcd284d55c762724d286a5c518a4c05dc1f2919",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/capture.bin": "9425a0fdc83a40fea1c620f493df579c66819a9afe1b28c34c82eebcfa88acfe",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/release_request.bin": "63fc5fbaabdf5e6ac8355720c737247176454705f8ad6d176f526b9d3c15eaab",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/metadata_after.bin": "569e13b9e2dab8290896ab043b7ac507bf6c3b6c4abadd37116abad52b42a2d0",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/lock.bin": "ad19cf75e5f697981cbc4c01e6ac79ae3ae93411134b5b26c8f257638acf8d60",
+    "reports/milestone6_4c11/owner-run-01/500khz/capture/lock_request.bin": "4513a9cc53f124a6013d870bf10f8222c9255436574ecbdda12f237482a5943e",
+    "reports/milestone6_4c11/owner-run-02/state.json": "4076a36af300bcd69b82f47d20230d6367a0ae0c821c71265dce6d4681e665cf",
+    "reports/milestone6_4c11/owner-run-02/owner.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/milestone6_4c11/owner-run-02/1000khz/comparison.json": "ba8420d25d5d99d8fc2121154ae20c0133b7988a0cea82a6f9f0a4560133bc71",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0004-write-intent.json": "f30c292e30828f454d3744c2d0aeae23f05c3e9185e50c1c4d80de8d30a87a20",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0012-response.bin": "663e43e0f19b162f069e934ec0bf23a94aa51ca23807bbb5c38d31c7e3731db8",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0001-response.bin": "3f383e899eda8d2fc4136d558831f111a861c952a098fa680d84829806a6e739",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0020-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0012-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0000-profile.json": "7cf8455ed555676f01956d4434cd743e6ffdf4b7391c7ac53af14f43c044ddda",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0015-read-intent.json": "3c8ddc05a5466631ae3c6740de764aab293472efe9a6714abb190c212907bce7",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0003-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0019-response.bin": "f317ae3cb73752f0bdef2e07f5f8b70e6223cbd212260a2db7f4c59b3b6e4467",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0020-response.bin": "709dfab08772aac9c6f61da0f27fc7bac0bebe58f0ea188149771b031fe1ee38",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0017-write-intent.json": "eda6c78a6bb7b18555301db320f84bc26c76000f8c4b7a3b39f83508fccf9f5a",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0006-response.bin": "f317ae3cb73752f0bdef2e07f5f8b70e6223cbd212260a2db7f4c59b3b6e4467",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0013-response.bin": "f94af50f86ad6fb3d3eaef792c55e08921055636463b1499faeb3af201e69bf7",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0019-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0007-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0016-response.bin": "f94af50f86ad6fb3d3eaef792c55e08921055636463b1499faeb3af201e69bf7",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0003-response.bin": "79af0e7a4500467ba28030d56ab431010ef7f8340216f9c75c86bab80da0ef14",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0018-write-returned.json": "42b3169e3c4f27c50a7dc53127bcb359b98b446396bb3d60d50b6347a15ec3dd",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0009-write-intent.json": "b65ebba101c75a426b0f0e76b35ec0a3fb99433adf54e417b8207b939257aa2b",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0014-read-intent.json": "3c8ddc05a5466631ae3c6740de764aab293472efe9a6714abb190c212907bce7",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0010-write-returned.json": "3d80a2c5c33d712540e9be04ebb3039eb8039a3ae17b6c7ff10dab9d7889af79",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0006-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0008-response.bin": "f94af50f86ad6fb3d3eaef792c55e08921055636463b1499faeb3af201e69bf7",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0014-response.bin": "9c04039974c6bfbf46585ecb5eefdd5242d8f1aeae09acfbb8813b23e94e8b6d",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0002-response.bin": "178527b987853cef93609ccfc0ff93a161814670d0e9dc4acd8a0b65f8309e43",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0011-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0007-response.bin": "015cd92ef1ab60e42a839cb6ffb2d094123d8cbc10bc3f1aaedb46fc18ffd79f",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0008-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0005-write-returned.json": "09e265b14fd2a857cd00fd4cdae74c0c9db914e34fdbaffedcafe4e0e05570b8",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0011-response.bin": "f317ae3cb73752f0bdef2e07f5f8b70e6223cbd212260a2db7f4c59b3b6e4467",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0015-response.bin": "9c04039974c6bfbf46585ecb5eefdd5242d8f1aeae09acfbb8813b23e94e8b6d",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0001-read-intent.json": "4672df2ba6bca63a22331c82a7ca94253f66689e8cf97ea597b7a12c4d41b587",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0016-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0013-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-02/1000khz/events/0002-read-intent.json": "e5005596107ee25bf94f5ae91b14343a4af24aceff529a101e335cf620996f85",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/capture_second.bin": "9c04039974c6bfbf46585ecb5eefdd5242d8f1aeae09acfbb8813b23e94e8b6d",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/release.bin": "709dfab08772aac9c6f61da0f27fc7bac0bebe58f0ea188149771b031fe1ee38",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/capture.csv": "d0314f777974fc6841ebeaad5c0bb3c17f0453e582d3d20233e7bb62059acf3a",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/applied.bin": "015cd92ef1ab60e42a839cb6ffb2d094123d8cbc10bc3f1aaedb46fc18ffd79f",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/metadata.bin": "f94af50f86ad6fb3d3eaef792c55e08921055636463b1499faeb3af201e69bf7",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/manifest.json": "ef64a44ddcf7fd07bf622a0f4332288bb6788445050d1baeaef78dad4feff353",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/request.bin": "e118bc610ec6e6ef8e997b74fbe206524e0c826b48ba7b7f4edcbe47425e2346",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/capture.bin": "9c04039974c6bfbf46585ecb5eefdd5242d8f1aeae09acfbb8813b23e94e8b6d",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/release_request.bin": "8be9ce91ad8da34b32de8f28331e4761dcf379b758d161099cf83cd61559cdf4",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/metadata_after.bin": "f94af50f86ad6fb3d3eaef792c55e08921055636463b1499faeb3af201e69bf7",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/lock.bin": "663e43e0f19b162f069e934ec0bf23a94aa51ca23807bbb5c38d31c7e3731db8",
+    "reports/milestone6_4c11/owner-run-02/1000khz/capture/lock_request.bin": "1fb0084762b207045e4587e4518a545f96f03a4dad059b4524a2bdd49de74f2f",
+    "reports/milestone6_4c11/owner-run-03/state.json": "e3fea516281583e7d11c6afc4ca4a5b43c51a10457b0eaace1df80f557256d10",
+    "reports/milestone6_4c11/owner-run-03/owner.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/milestone6_4c11/owner-run-03/2000khz/comparison.json": "3e15fc0cdc72567d57b8ffbdec41ca28a420d1b998dcf6d85084219544862c4a",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0004-write-intent.json": "3f567ceab5f99bbdf7899a860776cf29a3a8e7325aaf1ad19e9e71da6b416b26",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0012-response.bin": "15a563c050cb1b0e5e25c10b0df576fbc5f20d0b3319be04c2940a6f5ef7fcc8",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0001-response.bin": "3f383e899eda8d2fc4136d558831f111a861c952a098fa680d84829806a6e739",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0020-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0012-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0000-profile.json": "7cf8455ed555676f01956d4434cd743e6ffdf4b7391c7ac53af14f43c044ddda",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0015-read-intent.json": "3c8ddc05a5466631ae3c6740de764aab293472efe9a6714abb190c212907bce7",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0003-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0019-response.bin": "db4a432c33331f2b98720f8f70c2ead78511cfdd833462be028ad8bd53c22340",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0020-response.bin": "67bb5685414e5ad0fca3f7a1b5992d02ab7c6ab25a8af8760d74c06596bc32a6",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0017-write-intent.json": "196694764633da6db40ae990abf3db2b842de0f6c68535b7ce71fd232d9b73f0",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0006-response.bin": "db4a432c33331f2b98720f8f70c2ead78511cfdd833462be028ad8bd53c22340",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0013-response.bin": "5a3264b87e9493ad256916590449110953a477e4404122f2389b6a58e07e5cc0",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0019-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0007-read-intent.json": "5372509216111657a445efe14145572d30dbff808339c2d7c370f74970cbd957",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0016-response.bin": "5a3264b87e9493ad256916590449110953a477e4404122f2389b6a58e07e5cc0",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0003-response.bin": "709dfab08772aac9c6f61da0f27fc7bac0bebe58f0ea188149771b031fe1ee38",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0018-write-returned.json": "43840bce2c01e894a5bbab705a009a28c076610886a0a42de1f682eae6c1d3c6",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0009-write-intent.json": "f5ad4a512b3931ed998ef5ec45cfe83268ff9dc5100678d98db2b71ed1e9a971",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0014-read-intent.json": "3c8ddc05a5466631ae3c6740de764aab293472efe9a6714abb190c212907bce7",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0010-write-returned.json": "c4dcc10aba50c6d7d82a0f475f865e86155351cdb97e8e9dc7de1fdd978fdd13",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0006-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0008-response.bin": "5a3264b87e9493ad256916590449110953a477e4404122f2389b6a58e07e5cc0",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0014-response.bin": "74fdd0c59d1b083adc01fe8d581fe7733c3405670a64bebdc07d866c49a9a3c3",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0002-response.bin": "f317ae3cb73752f0bdef2e07f5f8b70e6223cbd212260a2db7f4c59b3b6e4467",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0011-read-intent.json": "c93c7ab513f7c8fe42d7ca0e1849c73b0ce4a525fde68f53e9517d8b2ae37994",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0007-response.bin": "5b8767c672a4acf732517cebbeed8c19cd2a6038c8c9174b6b6a47c27c38f2aa",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0008-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0005-write-returned.json": "6f71af139ba4dde6fdc2e5c54c0cc77d03f15b6ebe9a7079c282b317995b05a5",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0011-response.bin": "db4a432c33331f2b98720f8f70c2ead78511cfdd833462be028ad8bd53c22340",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0015-response.bin": "74fdd0c59d1b083adc01fe8d581fe7733c3405670a64bebdc07d866c49a9a3c3",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0001-read-intent.json": "4672df2ba6bca63a22331c82a7ca94253f66689e8cf97ea597b7a12c4d41b587",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0016-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0013-read-intent.json": "900b2ed238055fe9ad46de75b7955fa13ce9bb5742506ae57ab876f57e671c62",
+    "reports/milestone6_4c11/owner-run-03/2000khz/events/0002-read-intent.json": "e5005596107ee25bf94f5ae91b14343a4af24aceff529a101e335cf620996f85",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/capture_second.bin": "74fdd0c59d1b083adc01fe8d581fe7733c3405670a64bebdc07d866c49a9a3c3",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/release.bin": "67bb5685414e5ad0fca3f7a1b5992d02ab7c6ab25a8af8760d74c06596bc32a6",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/capture.csv": "3f6a7a9cd4dc7ddf7a8601aad98e877d7f47a7b3ef46dd478125c8c981797474",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/applied.bin": "5b8767c672a4acf732517cebbeed8c19cd2a6038c8c9174b6b6a47c27c38f2aa",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/metadata.bin": "5a3264b87e9493ad256916590449110953a477e4404122f2389b6a58e07e5cc0",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/manifest.json": "538095ec6edee0cf83d30f8db8d4f4cbbbe53f19a33161c59c2e8d1218dd1322",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/request.bin": "d49ee9af147bd5207b6371b39b9964a26f7d441057e3df3824589b9f0a779aad",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/capture.bin": "74fdd0c59d1b083adc01fe8d581fe7733c3405670a64bebdc07d866c49a9a3c3",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/release_request.bin": "a8043303f2274bbe06e1f99a59b10e2dadc86712862b21c1d75a1a22f3deaf52",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/metadata_after.bin": "5a3264b87e9493ad256916590449110953a477e4404122f2389b6a58e07e5cc0",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/lock.bin": "15a563c050cb1b0e5e25c10b0df576fbc5f20d0b3319be04c2940a6f5ef7fcc8",
+    "reports/milestone6_4c11/owner-run-03/2000khz/capture/lock_request.bin": "7da913e55cfdc558492f81151e6ffcd24ab6cb239db221c89e2c0a6d12d025f7"
+  },
+  "plot_script_sha256": "cd33097331cc82e9e522d6a69776639c17890807f9db366dd1fc43e881de6458",
+  "images": {
+    "fig01_physical_runtime_frequencies.png": {
+      "width": 2400,
+      "height": 1350,
+      "sha256": "7a22eb195c312e0ff153e5cc491956774625b96512e81c46d5e1e8231fc19477"
+    },
+    "fig02_hardware_vs_python.png": {
+      "width": 2400,
+      "height": 1350,
+      "sha256": "c4f3062745f9186a954f48096be2e4fe8e1a8794d8b802239bbb646d8f9da4a7"
+    },
+    "fig03_iq_constellations.png": {
+      "width": 2400,
+      "height": 1350,
+      "sha256": "8d528d6e173a33d47e5113e649c403ae7eb3e262664fe969d8e1160358d03982"
+    },
+    "fig04_numerical_error.png": {
+      "width": 2400,
+      "height": 1350,
+      "sha256": "8c0245fce53f994ce6143cddd2e574a52958d56cf9c542108243645dbac230ea"
+    },
+    "fig05_runtime_configuration_timeline.png": {
+      "width": 2400,
+      "height": 1350,
+      "sha256": "5417032179417767cbe16e49ede1ce1cc13cc2a7c8700c9ef34189ae073367e8"
+    },
+    "fig06_engineering_summary.png": {
+      "width": 2400,
+      "height": 1350,
+      "sha256": "1e6145b47127fb8b6f184ec5a3baab757358fe9b2468928dbe840c39b813a50c"
+    },
+    "fig07_linkedin_fpga_runtime.png": {
+      "width": 2400,
+      "height": 1350,
+      "sha256": "a95ee562e52cd1600c631b4549d84fe60215705d2825b34e174502fee7ae507b"
+    }
+  },
+  "provenance": "Owner-reported hardware acquisition and no reprogramming; journals/ACKs support continuity but do not authenticate device identity or loaded bitstream.",
+  "timing": "12 MHz nominal configured clock; no clock calibration or acquisition timestamps. File mtimes are not acquisition times.",
+  "coverage": "First 1024 phase-zero samples of each 10000-sample zero-step repeating chirp; digital path only."
+}
